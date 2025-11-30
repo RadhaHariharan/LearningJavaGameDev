@@ -1,0 +1,55 @@
+ITEM = {
+	stacks = false
+	price = 365
+	nameId = 76
+	shopId = compostShop
+	components = [
+		range = {
+			width = 2
+			height = 1
+        }
+        speed = {
+        }
+		compost_spreader = {
+		}
+		upgradable = {
+			upgrades = [
+				range_upgrade = {
+					basePrice = 150
+					priceIncrease = 2.25
+				}
+				speed_upgrade = {
+					basePrice = 50
+					priceIncrease = 2.25
+				}
+			]
+		}
+		icon_creator = {
+			rotation_preset = tool
+			parts = [
+				main = {
+					mesh_options = [
+						{
+							model_file = trowel
+						}
+					]
+				}
+			]
+		}
+		icon_upgrader = {
+			upgrade_info = {
+				main_colour_upgrade = {
+					upgrade_id = speed_upgrade
+					colour_set = speed_colours
+				}
+				part_upgrades = [
+					{
+						part_id = main
+						upgrade_id = range_upgrade
+						tier_colours = null
+					}
+				]
+			}
+		}
+	]	
+}

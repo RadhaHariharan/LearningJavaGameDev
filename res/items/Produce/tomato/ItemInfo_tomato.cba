@@ -1,0 +1,24 @@
+ITEM = {
+	stacks = true
+	price = 5
+	nameId = 26
+	components = [
+		holdable = {
+		}
+		produce = {
+			premium_price_extra = 10
+			category = vine_veg
+		}
+		compostable = {
+		}
+		containable = {
+			colour = #d36f6f
+			linear_colour = false
+			mesh_id = spheres
+		}
+		item_mesh = {
+			type_id = model_file
+			model_file = tomatoModel.cba
+		}
+	]	
+}

@@ -1,0 +1,29 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			scale = 1
+			additive = false
+			modelFile = grass.cba
+		}
+	]
+}
+DECORATION = {
+	radius = 0.28
+	deathEffect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplodeCute.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.337;0.456;0.133
+			}
+		]
+	}
+}

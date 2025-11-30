@@ -1,0 +1,17 @@
+ITEM = {
+	stacks = true
+	price = 85
+	nameId = honey_jar_name
+	components = [
+		holdable = {
+		}
+		produce = {
+			category = condiments
+		}
+		item_mesh = {
+			type_id = model_file
+			model_file = honeyJarMesh.cba
+			pivot_height = 0.2
+		}
+	]	
+}

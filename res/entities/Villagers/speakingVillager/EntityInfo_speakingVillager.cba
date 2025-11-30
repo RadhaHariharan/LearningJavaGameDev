@@ -1,0 +1,51 @@
+STANDARD = {
+	save = false
+}
+RENDER = {
+	models = [
+		{
+			scale = 1
+			additive = false
+			modelFile = CuteVillager.cba
+		}
+		{
+			modelFile = hair0.cba
+		}
+		{
+			modelFile = hair1.cba
+		}
+		{
+			modelFile = hair2.cba
+		}
+		{
+			modelFile = hair3.cba
+		}
+		{
+			modelFile = hair4.cba
+		}
+		{
+			modelFile = hair5.cba
+		}
+	]
+	parts = [
+		body = {
+			startShown = true
+			useMainTransform = true
+			defaultMesh = 0
+		}
+		hair = {
+			startShown = true
+			useMainTransform = true
+			defaultMesh = 1
+			mesh_group = 1;2;3;4;5;6
+		}
+	]
+}
+VILLAGER = {
+}
+PICKING = {
+}
+PERSON_RANDOMIZER = {
+}
+DIALOGUE = {
+}

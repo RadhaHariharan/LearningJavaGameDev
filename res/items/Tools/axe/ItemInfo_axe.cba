@@ -1,0 +1,61 @@
+ITEM = {
+	stacks = false
+	price = 500
+	nameId = axe_item_name
+	shop_info = {
+		shop_id = toolShop
+		category = tools
+	}
+	components = [
+	    speed = {
+        }
+		upgradable = {
+			upgrades = [
+				speed_upgrade = {
+					basePrice = 20
+					priceIncrease = 2.3
+				}
+			]
+		}
+		axe = {
+		}
+		icon_creator = {
+			rotation = 0;15;30
+			parts = [
+				main = {
+					mesh_options = [
+						{
+							model_file = axe0
+						}
+						{
+							model_file = axe1
+						}
+						{
+							model_file = axe2
+						}
+						{
+							model_file = axe3
+						}
+						{
+							model_file = axe4
+						}
+						{
+							model_file = axe5
+						}
+					]
+				}
+			]
+		}
+		icon_upgrader = {
+			upgrade_info = {
+				part_upgrades = [
+					{
+						part_id = main
+						upgrade_id = speed_upgrade
+						tier_colours = null
+					}
+				]
+			}
+		}
+	]	
+}

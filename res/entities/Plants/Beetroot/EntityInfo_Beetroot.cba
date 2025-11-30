@@ -1,0 +1,65 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = beetroot0.cba
+		}
+		{
+			modelFile = beetroot1.cba
+		}
+		{
+			modelFile = beetroot2.cba
+		}
+	]
+}
+PICKING = {
+}
+INFO = {
+	name = 101
+	showName = true
+}
+TILE_OBJECT = {
+	size = 1
+	terrainType = soil
+}
+SEED = {
+	germinationTime = 30
+}
+HEALTH = {
+	healthDownTime = 175
+}
+GROWTH = {
+	modelStages = 1;2
+	growTime = 200
+}
+HARVESTABLE = {
+	itemId = beetroot
+	effect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplode.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.170932;0.299987;0.14823
+			}
+		]
+	}
+}
+WATER_REQ = {
+	dryOutTime = 80
+}
+WEEDS_REQ = {
+	influence = 1
+	weedTime = 228
+}
+SOIL_QUALITY_REQ = {
+	baseValue = 0.85
+}
+AGE = {
+}

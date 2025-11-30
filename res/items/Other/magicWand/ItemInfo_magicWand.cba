@@ -1,0 +1,16 @@
+ITEM = {
+	stacks = false
+	price = 580
+	nameId = stall_upgrade_kit
+	description = upgrade_kit_desc
+	components = [
+		range = {
+			width = 10
+			height = 10
+        }
+        speed = {
+        }
+		magic_wand = {
+		}
+	]	
+}

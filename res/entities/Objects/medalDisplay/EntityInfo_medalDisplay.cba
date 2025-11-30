@@ -1,0 +1,158 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = table.cba
+		}
+		{
+			modelFile = medal0.cba
+		}
+	]
+	parts = [
+		table = {
+			startShown = true
+			useMainTransform = true
+			defaultMesh = 0
+		}
+		medal0 = {
+			startShown = false
+			useMainTransform = false
+			initial_position = 0;0;0
+			defaultMesh = 1
+		}
+		medal1 = {
+			startShown = false
+			useMainTransform = false
+			initial_position = 0.366;0;0
+			defaultMesh = 1
+		}
+		medal2 = {
+			startShown = false
+			useMainTransform = false
+			initial_position = 0.732;0;0
+			defaultMesh = 1
+		}
+		medal3 = {
+			startShown = false
+			useMainTransform = false
+			initial_position = 1.098;0;0
+			defaultMesh = 1
+		}
+		medal4 = {
+			startShown = false
+			useMainTransform = false
+			initial_position = 1.464;0;0
+			defaultMesh = 1
+		}
+		medal5 = {
+			startShown = false
+			useMainTransform = false
+			initial_position = 1.83;0;0
+			defaultMesh = 1
+		}
+		medal6 = {
+			startShown = false
+			useMainTransform = false
+			initial_position = 0;-0.125;0.35
+			defaultMesh = 1
+		}
+		medal7 = {
+			startShown = false
+			useMainTransform = false
+			initial_position = 0.366;-0.125;0.35
+			defaultMesh = 1
+		}
+		medal8 = {
+			startShown = false
+			useMainTransform = false
+			initial_position = 0.732;-0.125;0.35
+			defaultMesh = 1
+		}
+		medal9 = {
+			startShown = false
+			useMainTransform = false
+			initial_position = 1.098;-0.125;0.35
+			defaultMesh = 1
+		}
+		medal10 = {
+			startShown = false
+			useMainTransform = false
+			initial_position = 1.464;-0.125;0.35
+			defaultMesh = 1
+		}
+		medal11 = {
+			startShown = false
+			useMainTransform = false
+			initial_position = 1.83;-0.125;0.35
+			defaultMesh = 1
+		}
+	]
+}
+INFO = {
+	show_entity_info = false
+}
+TILE_OBJECT = {
+	size = 3
+	isBlock = true
+	terrainType = grass
+}
+PICKING = {
+}
+DESTRUCTIBLE = {
+	item_id = medalDisplay
+	retrieve_chance = 1
+}
+MEDAL_DISPLAY = {
+	medal_slots = [
+		{
+			part_id = medal0
+			medal_id = wheatMedal
+		}
+		{
+			part_id = medal1
+			medal_id = carrotMedal
+		}
+		{
+			part_id = medal2
+			medal_id = turnipMedal
+		}
+		{
+			part_id = medal3
+			medal_id = beetrootMedal
+		}
+		{
+			part_id = medal4
+			medal_id = potatoMedal
+		}
+		{
+			part_id = medal5
+			medal_id = cabbageMedal
+		}
+		{
+			part_id = medal6
+			medal_id = broccoliMedal
+		}
+		{
+			part_id = medal7
+			medal_id = tomatoMedal
+		}
+		{
+			part_id = medal8
+			medal_id = leekMedal
+		}
+		{
+			part_id = medal9
+			medal_id = sweetcornMedal
+		}
+		{
+			part_id = medal10
+			medal_id = beansMedal
+		}
+		{
+			part_id = medal11
+			medal_id = blueberryMedal
+		}
+	]
+}

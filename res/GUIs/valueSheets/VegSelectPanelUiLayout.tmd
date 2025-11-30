@@ -1,0 +1,8 @@
+{
+	top_padding = 35
+	side_padding = 68
+	bottom_padding = 25
+	bar_x_pad = 30
+	bar_top_pad = 30
+	bar_bottom_pad = 15
+}

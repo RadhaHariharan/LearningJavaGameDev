@@ -1,0 +1,20 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = Cube.cba
+		}
+	]
+}
+TILE_OBJECT = {
+	size = 1
+	isBlock = true
+	terrainType = grass
+}
+PICKING = {
+	name = 123
+}
+PLASTIC_MELTER = {
+}

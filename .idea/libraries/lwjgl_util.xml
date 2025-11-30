@@ -1,0 +1,20 @@
+<component name="libraryTable">
+  <library name="lwjgl_util">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../lwjgl/lwjgl_util.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../lwjgl/lwjgl-glfw-natives-macos-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../lwjgl/lwjgl-glfw.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../lwjgl/lwjgl-natives-macos-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../lwjgl/lwjgl-openal-natives-macos-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../lwjgl/lwjgl-openal.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../lwjgl/lwjgl-opengl-natives-macos-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../lwjgl/lwjgl-opengl.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../lwjgl/lwjgl-stb-natives-macos-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../lwjgl/lwjgl-stb.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../lwjgl/lwjgl.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../lwjgl/PNGDecoder.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

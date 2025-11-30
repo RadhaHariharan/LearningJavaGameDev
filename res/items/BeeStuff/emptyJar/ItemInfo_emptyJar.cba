@@ -1,0 +1,12 @@
+ITEM = {
+	stacks = true
+	price = 10
+	nameId = empty_jar_name
+	shop_info = {
+		shop_id = animal_shop
+	}
+	components = [
+		honey_jar = {
+		}
+	]	
+}

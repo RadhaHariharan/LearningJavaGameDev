@@ -1,0 +1,21 @@
+STANDARD = {
+	save = false
+}
+RENDER = {
+	models = [
+		{
+			scale = 1
+			additive = false
+			modelFile = SignModel.cba
+		}
+	]
+}
+PICKING = {
+	name = sale_sign_name
+}
+INFO = {
+	name = sale_sign_name
+	showName = false
+}
+SALE_SIGN = {
+}

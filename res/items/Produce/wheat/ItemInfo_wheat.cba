@@ -1,0 +1,26 @@
+ITEM = {
+	stacks = true
+	price = 16
+	nameId = 10
+	components = [
+		holdable = {
+		}
+		produce = {
+			priceIncreaseFactor = 1.5
+			category = grains
+		}
+		compostable = {
+		}
+		containable = {
+			colour = 0.744119;0.45282;0.062415
+			linear_colour = true
+			mesh_id = wheat
+		}
+		item_mesh = {
+			type_id = entity_reference
+			entity_id = wheat
+			mesh_index = 2
+			pivot_height = 0.5
+		}
+	]		
+}

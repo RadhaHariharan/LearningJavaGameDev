@@ -1,0 +1,75 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = sweetcorn0.cba
+		}
+		{
+			modelFile = sweetcorn1.cba
+		}
+		{
+			modelFile = sweetcorn2.cba
+		}
+	]
+}
+PICKING = {
+}
+INFO = {
+	name = 153
+	showName = true
+}
+TILE_OBJECT = {
+	size = 1
+	terrainType = soil
+}
+SEED = {
+	germinationTime = 60
+}
+HEALTH = {
+	healthDownTime = 300
+}
+GROWTH = {
+	modelStages = 1;2
+	growTime = 700
+}
+HARVESTABLE = {
+	itemId = sweetcorn
+	flying_item_emitter = {
+		offset = 0;1;0
+		velocity_calculator = {
+			id = standard
+			speed = 7.5
+			variance_degrees = 7
+		}
+	}
+	effect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplode.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.297239;0.478572;0.075281
+			}
+		]
+	}
+}
+WATER_REQ = {
+	dryOutTime = 170
+}
+SOIL_QUALITY_REQ = {
+	baseValue = 0.4
+	compostUseTime = 1000
+}
+WEEDS_REQ = {
+	influence = 0.2
+	weedTime = 528
+}
+AGE = {
+	harvestWindowTime = 400
+}

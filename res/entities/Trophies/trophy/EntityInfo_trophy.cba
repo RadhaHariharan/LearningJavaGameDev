@@ -1,0 +1,18 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = model.cba
+		}
+	]
+}
+TILE_OBJECT = {
+	size = 2
+	isBlock = true
+	terrainType = grass
+}
+PICKING = {
+	name = 48
+}

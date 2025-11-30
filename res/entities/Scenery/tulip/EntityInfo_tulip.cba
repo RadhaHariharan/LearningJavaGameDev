@@ -1,0 +1,34 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			scale = 1
+			additive = false
+			modelFile = Grassy.cba
+		}
+	]
+}
+DECORATION = {
+	radius = 0.3
+	deathEffect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplode.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = #496f1f
+			}
+			{
+				type = float
+				varName = averageSize
+				value = 0.05
+			}
+		]
+	}
+}

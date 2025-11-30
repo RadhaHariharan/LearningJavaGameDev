@@ -1,0 +1,50 @@
+ITEM = {
+	stacks = false
+	price = 95
+	nameId = 119
+	shop_info = {
+		shop_id = toolShop
+		category = tools
+	}
+	components = [
+		range = {
+			width = 2
+			height = 1
+        }
+        speed = {
+        }
+		dibber = {
+		}
+		upgradable = {
+			upgrades = [
+				range_upgrade = {
+					basePrice = 57
+					priceIncrease = 2.3
+				}
+				speed_upgrade = {
+					basePrice = 27
+					priceIncrease = 2.3
+				}
+			]
+		}
+		icon_creator = {
+			rotation_preset = tool
+			single_part_model_ids = dibber0;dibber1;dibber2;dibber3;dibber4
+		}
+		icon_upgrader = {
+			upgrade_info = {
+				main_colour_upgrade = {
+					upgrade_id = speed_upgrade
+					colour_set = speed_colours
+				}
+				part_upgrades = [
+					{
+						part_id = main
+						upgrade_id = range_upgrade
+						tier_colours = null
+					}
+				]
+			}
+		}
+	]	
+}

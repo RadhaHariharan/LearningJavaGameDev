@@ -1,0 +1,13 @@
+particleSystem = {
+	type = compound
+	effects = [
+		{
+			type = reference
+			id = newDust.cba
+		}
+		{
+			type = reference
+			id = lotsOfRubble.cba
+		}
+	]
+}

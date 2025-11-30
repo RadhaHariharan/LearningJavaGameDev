@@ -1,0 +1,14 @@
+ITEM = {
+	stacks = true
+	price = 1290
+	nameId = autoplanter_name
+	shop_info = {
+		shop_id = toolShop
+		category = production
+	}
+	components = [
+		connectObject = {
+			blueprintId = autoplanter
+		}
+	]	
+}

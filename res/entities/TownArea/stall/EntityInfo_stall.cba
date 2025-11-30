@@ -1,0 +1,95 @@
+STANDARD = {
+	save = false
+}
+RENDER = {
+	uses_texturing = true
+	models = [
+		{
+			additive = false
+			modelFile = StallRed.cba
+		}
+		{
+			additive = true
+			modelFile = box1.cba
+		}
+		{
+			additive = true
+			modelFile = box2.cba
+		}
+		{
+			additive = true
+			modelFile = box3.cba
+		}
+		{
+			additive = true
+			modelFile = box4.cba
+		}
+		{
+			additive = true
+			modelFile = box5.cba
+		}
+		{
+			additive = true
+			modelFile = box6.cba
+		}
+		{
+			additive = true
+			modelFile = box7.cba
+		}
+		{
+			additive = false
+			modelFile = veg1.cba
+		}
+		{
+			additive = true
+			modelFile = veg2.cba
+		}
+		{
+			additive = true
+			modelFile = veg3.cba
+		}
+		{
+			additive = true
+			modelFile = veg4.cba
+		}
+		{
+			additive = true
+			modelFile = veg5.cba
+		}
+		{
+			additive = true
+			modelFile = veg6.cba
+		}
+		{
+			additive = true
+			modelFile = veg7.cba
+		}
+		{
+			additive = false
+			modelFile = banner.cba
+		}
+	]
+	parts = [
+		main = {
+			startShown = true
+			useMainTransform = true
+			defaultMesh = 0
+			mesh_group = 0;1;2;3;4;5;6;7
+		}
+		veggies = {
+			startShown = false
+			useMainTransform = true
+			defaultMesh = 8
+			mesh_group = 8;9;10;11;12;13;14
+		}
+		marketing = {
+			startShown = false
+			useMainTransform = true
+			defaultMesh = 15
+		}
+	]
+}
+PICKING = {
+}
+STALL = {
+}

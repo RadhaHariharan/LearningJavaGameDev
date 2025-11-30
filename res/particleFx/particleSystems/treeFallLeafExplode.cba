@@ -1,0 +1,58 @@
+particleSystem = {
+	type = emitter
+	settings = {
+		type = mesh
+		model = treeLeaf.cba
+		pps = 20
+		ppp = 432
+		components = [
+			{
+				type = LIFE_LENGTH
+				averageLife = 0.7
+				std = 0.3
+			}
+			{
+				type = SPHERE_SPAWN
+				radius = 1
+				radius_y = 0.5
+			}
+			{
+				type = GRAVITY
+				gravity = -7.5
+			}
+			{
+				type = DRAG
+				drag = 5.5
+			}
+			{
+				type = COLOUR
+				colour = 0.55;0.56;0.17
+			}
+			{
+				type = ROTATE_3D
+				rotateSpeed = 500
+			}
+			{
+				type = OFFSET
+				offset = 0;4;0
+			}
+			{
+				type = FADE
+				fadeInEnd = 0.07
+				fadeOutStart = 0.75
+			}
+			{
+				type = SIZE
+				averageSize = 1.2
+				std = 0.2
+			}
+			{
+				type = SPEED
+				initialDirection = 0;0;-1
+				angle = 60
+				initialSpeed = 17.5
+				speedStd = 0.1
+			}
+		]
+	}
+}

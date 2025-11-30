@@ -1,0 +1,10 @@
+Failed to find root folder
+
+Failed to get root folder - class loader. Folder: /Users/radhahariharan/JavaGameDevelopment/Learning/out/production/Learning
+
+Failed to get root folder - protection domain. Folder: /Users/radhahariharan/JavaGameDevelopment/Learning/out/production
+
+Failed to get root folder - class resource. Folder: /Users/radhahariharan/JavaGameDevelopment/Learning/out/production/Learning/thinmatrix/toolbox/fileUtils
+
+Failed to get root folder - class loader. Folder: /Users/radhahariharan/JavaGameDevelopment/Learning/.
+

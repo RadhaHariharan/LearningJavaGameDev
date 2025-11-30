@@ -1,0 +1,18 @@
+ITEM = {
+	stacks = true
+	price = 300
+	nameId = 111
+	shop_info = {
+		shop_id = seedShop
+		lock_info = {
+			lock_type = amount_sold_lock
+			amount_needed = 5000
+		}
+	}
+	description = blueberry_bush_desc
+	components = [
+		seed = {
+			blueprintId = blueberryBush
+		}
+	]
+}

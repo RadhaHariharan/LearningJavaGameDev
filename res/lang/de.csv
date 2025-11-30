@@ -1,0 +1,186 @@
+1;Du hast keine Erzeugnisse in deinem Inventar, die du verkaufen kannst.
+2;Alles verkaufen
+3;Kaufen
+4;Inventar
+5;Gehwegplatten
+6;Kohl
+7;Karotte
+8;Kartoffel
+9;Steckrübe
+10;Weizen
+11;Kohl-Samen
+12;Karotten-Samen
+13;Kartoffel-Samen
+14;Steckrüben-Samen
+15;Weizen-Samen
+16;Erntegabel
+17;Schaufel
+18;Tante Emma Laden
+19;Sammy's Saatgutladen
+20;Tamaras Werkzeuge
+21;Bienenstock
+22;Komposthaufen
+23;Rasen
+24;Tomaten-Samen
+25;Gartenschere
+26;Tomate
+27;Elektrische Gartenschere
+28;Apfelbaum Setzling
+29;Apfel
+30;Gießkanne
+31;Brunnen
+32;Apfelbaum
+33;Weizen
+34;Bienenstock
+35;Kohl
+36;Karotte
+37;Komposthaufen
+38;Kartoffelpflanze
+39;Tomatenpflanze
+40;Steckrübe
+41;Brunnen
+42;Wasser
+43;T O T
+44;Gesundheit
+45;Gießkanne III
+46;Erntegabel II
+47;Dibber
+48;Goldene Karotte
+49;Ermöglicht es, Samen auf mehreren Feldern gleichzeitig zu pflanzen.
+50;Pflückt Früchte von einer Pflanze, ohne sie zu zerstören.
+51;Erntet die Pflanzen, wenn sie ausgewachsen sind.
+52;Einige selbst angebaute Erzeugnisse!
+53;Kann zum anlegen von Pfaden verwendet werden.
+54;Ein Objekt, welches in der Welt platziert werden kann.
+55;Kann in Erde gepflanzt werden.
+56;Gräbt ein Feld aus, um Flächen für die Bepflanzung zu schaffen.
+57;Setzt die Felder in ihren ursprünglichen Zustand zurück.
+58;Fülle sie an einem Brunnen auf und verwende sie zum Gießen deiner Pflanzen.
+59;Bereich
+60;Große Schaufel
+61;Gießkanne IV
+62;Kompost Eimer
+63;Fülle ihn mit Kompost und wende ihn auf deinen Pflanzen an, um sie zu nähren.
+64;Kapazität
+65;Komposthaufen
+66;Caleb's Kompost Emporium
+67;Fülle deinen Kompostbehälter mit diesem Kompostsack auf.
+68;Einfacher Kompost
+69;Super Kompost
+70;Fruchtiger Kompost
+71;Wasserrückhaltung
+72;Wachstumsrate
+73;Wachstumsrate der Früchte
+74;Ertragserhöhung
+75;Bodenqualität
+76;Kelle
+77;Hilft, den Kompost schneller zu verteilen.
+78;Düngeeimer
+79;Kleine Gabel
+80;Hacke
+81;Entfernt Unkraut aus dem Boden.
+82;Unkraut
+83;Unkrautbekämpfung
+84;Chance zur Unkrautvernichtung
+85;Unkrautvernichter
+86;Rotwurzelkraut
+87;Wahrscheinlichkeit der Einführung
+88;Standard Unkraut
+89;Pflanzenreste
+90;Komposthaufen
+91;Lager
+92;Gib dies in einen Komposthaufen, um deinen eigenen Kompost herzustellen.
+93;Plane
+94;Lege sie über einen Komposthaufen, um die Pflanzenreste in Kompost umzuwandeln.
+95;Geschwindigkeit
+96;Holzschaufel
+97;Haus
+98;Dreck
+99;Rote Bete-Samen
+100;Rote Bete
+101;Roten Bete
+102;Schaf-Trophäe
+103;Neue Trophäe freigeschaltet:
+104;Eine sammelbare Trophäe. Platziere sie in deinem Garten, um sie dauerhaft freizuschalten. Sie wird in allen zukünftigen Spielständen in deinem Lager spawnen.
+105;Zu Verkaufen Schild
+106;Zu Verkaufen!
+107;Möchtest du dieses Grundstück für deinen Betrieb kaufen?
+108;Lauch
+109;Lauch-Samen
+110;Von Version
+111;Blaubeer Busch
+112;Blaubeere
+113;Blaubeer Busch
+114;Tomatenstange
+115;Holzzaun
+116;Schaufel-Trophäe
+117;Super Gartenschere
+118;Gießkanne II
+119;Kleiner Dibber
+120;Aufrüstungsladen
+121;Aufrüsten
+122;Vollständig aufgerüstet
+123;Item-Zerstörer
+124;Geschmolzenes Plastik
+125;Altersfaktor
+126;Standard
+127;Gut
+128;Premium
+129;Qualität
+130;Schubkarre
+131;Düngeeimer
+132;Düngemittel, welches dem Kompost beigemischt werden kann, um ihm eine besondere Wirkung zu verleihen.
+133;Wachstumsförderer
+134;Unkrautvernichter
+135;Befeuchter
+136;Wachstumsförderer II
+137;Dünger
+138;Inhalt
+139;Fruchtbar
+140;Düngemittel
+141;Sonnenuhr
+142;Gras
+143;Boden
+144;Gepflasterter Pfad
+145;Feldweg
+146;Trittstein
+147;Wasser
+148;Keimgeschwindigkeit
+149;Kompostzerfall
+150;Besen
+151;Wird verwendet, um Schmutz von den Wegen zu entfernen.
+152;Abstrakte Skulptur
+153;Zuckermais
+154;Zuckermais-Samen
+155;Brokkolifs
+156;Brokkoli-Samen
+157;Stangenbohnen
+158;Stangenbohnen-Samen
+159;Stabiler Halt
+160;Befeuchter II
+161;Befeuchter III
+162;Unkrautvernichter II
+163;Unkrautvernichter III
+164;Fruchtbar II
+165;Fruchtbar III
+166;Wachstumsförderer II
+167;Wachstumsförderer III
+168;Hasen-Statue
+169;Musik-Trophäe
+170;Spielen
+171;Meine Farmen
+172;Optionen
+173;Beenden
+174;Grafik
+175;Audio
+176;Steuerung
+177;Credits
+178;Neue Farm
+179;Vor $0$ Tagen
+180;Vor $0$ Stunden
+181;Vor $0$ Minuten
+182;Gerade eben
+183;Laden
+184;Löschen
+185;Momentan aktiv...
+186;$0$ Kaufen

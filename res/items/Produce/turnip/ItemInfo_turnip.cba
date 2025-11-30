@@ -1,0 +1,24 @@
+ITEM = {
+	stacks = true
+	price = 45
+	nameId = 9
+	components = [
+		holdable = {
+		}
+		produce = {
+			category = root_veg
+		}
+		compostable = {
+		}
+		containable = {
+			colour = #b47db4
+			mesh_id = spheres
+		}
+		item_mesh = {
+			type_id = entity_reference
+			entity_id = turnip
+			mesh_index = 2
+			pivot_height = 0.2
+		}
+	]		
+}

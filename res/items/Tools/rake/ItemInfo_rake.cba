@@ -1,0 +1,68 @@
+ITEM = {
+	stacks = false
+	price = 1200
+	nameId = rake_item_name
+	shop_info = {
+		shop_id = toolShop
+		category = tools
+	}
+	components = [
+        range = {
+        }
+        speed = {
+        }
+		efficiency = {
+		}
+		rake = {
+		}
+		upgradable = {
+			upgrades = [
+				range_upgrade = {
+					basePrice = 500
+					priceIncrease = 2.4
+				}
+				speed_upgrade = {
+					basePrice = 250
+					priceIncrease = 2.4
+				}
+				efficiency_upgrade = {
+					basePrice = 650
+					priceIncrease = 2.5
+				}
+			]
+		}
+		icon_creator = {
+			rotation_preset = tool
+			parts = [
+				handle = {
+					model_ids = rakeHandle0;rakeHandle1;rakeHandle2;rakeHandle3
+				}
+				head = {
+					parent_id = handle
+					local_offset = 0;0;0
+					model_ids = rakeHead0;rakeHead1;rakeHead2;rakeHead3
+				}
+			]
+		}
+		icon_upgrader = {
+			upgrade_info = {
+				main_colour_upgrade = {
+					upgrade_id = speed_upgrade
+					colour_set = speed_colours
+				}
+				part_upgrades = [
+					{
+						part_id = handle
+						upgrade_id = efficiency_upgrade
+						tier_colours = null
+					}
+					{
+						part_id = head
+						upgrade_id = range_upgrade
+						tier_colours = null
+					}
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,100 @@
+ITEM = {
+	stacks = false
+	price = 65
+	nameId = 30
+	shop_info = {
+		shop_id = toolShop
+		category = tools
+	}
+	components = [
+	    float_container = {
+            capacity = 15
+        }
+        range = {
+        }
+        speed = {
+        }
+		waterer = {
+		}
+		upgradable = {
+			upgrades = [
+				capacity_upgrade = {
+				}
+				range_upgrade = {
+					basePrice = 50
+					priceIncrease = 2.4
+				}
+				speed_upgrade = {
+					basePrice = 25
+					priceIncrease = 2.4
+				}
+			]
+		}
+		icon_creator = {
+			rotation = 20;15;0
+			parts = [
+				vessel = {
+					mesh_options = [
+						{
+							model_file = vessel0
+							attachment_points = -0.463;0.446;0
+						}
+						{
+							model_file = vessel1
+							attachment_points = -0.643;0.473;0
+						}
+						{
+							model_file = vessel2
+							attachment_points = -1.1263;0.5327;0
+						}
+						{
+							model_file = vessel3
+							attachment_points = -1.1901;0.5327;0
+						}
+						{
+							model_file = vessel4
+							attachment_points = -1.416;0.683;0
+						}
+						{
+							model_file = vessel5
+							attachment_points = -1.5;0.578;0
+						}
+						{
+							model_file = vessel6
+							attachment_points = -1.4738;0.65;0
+						}
+						{
+							model_file = vessel7
+							attachment_points = -1.4738;0.65;0
+						}
+					]
+				}
+				spout = {
+					parent_id = vessel
+					local_offset = -1;0.4725;0
+					model_ids = spout0;spout1;spout2;spout3;spout4;spout5;spout6;spout7
+				}
+			]
+		}
+		icon_upgrader = {
+			upgrade_info = {
+				main_colour_upgrade = {
+					upgrade_id = speed_upgrade
+					colour_set = speed_colours
+				}
+				part_upgrades = [
+					{
+						part_id = spout
+						upgrade_id = range_upgrade
+						tier_colours = null
+					}
+					{
+						part_id = vessel
+						upgrade_id = capacity_upgrade
+						tier_colours = null
+					}
+				]
+			}
+		}
+	]
+}

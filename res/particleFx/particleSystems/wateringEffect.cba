@@ -1,0 +1,13 @@
+particleSystem = {
+	type = compound
+	effects = [
+		{
+			type = reference
+			id = waterDrops.cba
+		}
+		{
+			type = reference
+			id = waterSplash.cba
+		}
+	]
+}

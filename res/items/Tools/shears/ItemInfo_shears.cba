@@ -1,0 +1,56 @@
+ITEM = {
+	stacks = false
+	price = 250
+	nameId = shears_name
+	shop_info = {
+		shop_id = animal_shop
+	}
+	components = [
+	    range = {
+        }
+        speed = {
+        }
+		shrub_cutter = {
+		}
+		upgradable = {
+			upgrades = [
+				range_upgrade = {
+					basePrice = 20
+					priceIncrease = 2.2
+				}
+				speed_upgrade = {
+					basePrice = 11
+					priceIncrease = 2.1
+				}
+			]
+		}
+		icon_creator = {
+			rotation_preset = tool
+			parts = [
+				main = {
+					mesh_options = [
+						{
+							model_file = shears
+						}
+					]
+				}
+			]
+		}
+		icon_upgrader = {
+			upgrade_info = {
+				main_colour_upgrade = {
+					upgrade_id = speed_upgrade
+					tier_colours = #6B6160;#6B6160;#939393;#939393;#46a2bb
+				}
+				part_upgrades = [
+					{
+						part_id = main
+						upgrade_id = range_upgrade
+						tier_meshes = 0
+						tier_colours = null
+					}
+				]
+			}
+		}
+	]	
+}

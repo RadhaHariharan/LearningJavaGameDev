@@ -1,0 +1,23 @@
+ITEM = {
+	stacks = true
+	price = 12
+	nameId = 8
+	components = [
+		holdable = {
+		}
+		produce = {
+			category = root_veg
+		}
+		compostable = {
+		}
+		containable = {
+			colour = 0.285322;0.207801;0.122513
+			linear_colour = true
+			mesh_id = spheres
+		}
+		item_mesh = {
+			type_id = model_file
+			model_file = potatoMesh.cba
+		}
+	]		
+}

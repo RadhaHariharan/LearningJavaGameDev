@@ -1,0 +1,29 @@
+STANDARD = {
+	save = false
+}
+RENDER = {
+	models = [
+		{
+			scale = 1
+			additive = false
+			modelFile = Restaurant.cba
+		}
+		{
+			scale = 1
+			additive = false
+			modelFile = Restaurant2story.cba
+		}
+	]
+}
+PICKING = {
+}
+ON_CLICK = {
+}
+TIERED_MODEL = {
+	tier_models = [
+		{
+			part_id = main
+			model_indices = 0;1
+		}
+	]
+}

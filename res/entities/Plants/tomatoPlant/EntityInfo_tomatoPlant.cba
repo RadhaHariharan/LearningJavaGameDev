@@ -1,0 +1,110 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = tomato0.cba
+		}
+		{
+			modelFile = tomato1.cba
+		}
+		{
+			modelFile = tomato2.cba
+		}
+		{
+			modelFile = tomato3.cba
+		}
+		{
+			additive = true
+			modelFile = tomatoFruit1.cba
+		}
+		{
+			modelFile = tomato4.cba
+		}
+		{
+			additive = true
+			modelFile = tomatoFruit2.cba
+		}
+	]
+}
+PICKING = {
+}
+INFO = {
+	name = 39
+	showName = true
+}
+TILE_OBJECT = {
+	size = 1
+	terrainType = soil
+}
+SEED = {
+	germinationTime = 30
+}
+HEALTH = {
+	healthDownTime = 210
+}
+GROWTH = {
+	modelStages = 1;2;3;5
+	growTime = 250
+}
+CLIMBER = {
+	growthStageCap = 2
+}
+HARVESTABLE = {
+	itemId = tomato
+	harvestCount = 6
+	effect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplode.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.102502;0.397725;0.031364
+			}
+		]
+	}
+}
+FRUITER = {
+	itemId = tomato
+	stageDuration = 140
+	fruitingCycles = [
+		{
+			requiredGrowthStage = 2
+			fruitStageModels = 4
+			fruitPerStage = 6
+		}
+		{
+			requiredGrowthStage = 3
+			fruitStageModels = 6
+			fruitPerStage = 12
+		}
+	]
+	flying_item_emitter = {
+		offset = 0;0;0
+		spawn_shape = {
+			id = line_spawn
+			length = 1.4
+		}
+		velocity_calculator = {
+			id = standard
+			speed = 7
+			variance_degrees = 30
+		}
+	}
+}
+WATER_REQ = {
+	dryOutTime = 90
+}
+WEEDS_REQ = {
+	influence = 1.0
+	weedTime = 400
+}
+AGE = {
+	harvestWindowTime = 600
+	ageDecreaseTime = 600
+}

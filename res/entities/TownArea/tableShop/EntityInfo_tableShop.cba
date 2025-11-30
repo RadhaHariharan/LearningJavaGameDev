@@ -1,0 +1,17 @@
+STANDARD = {
+	save = false
+}
+RENDER = {
+	models = [
+		{
+			scale = 1
+			additive = false
+			modelFile = OfficeTable.cba
+		}
+	]
+}
+PICKING = {
+}
+SHOP = {
+	shopId = stallShop
+}

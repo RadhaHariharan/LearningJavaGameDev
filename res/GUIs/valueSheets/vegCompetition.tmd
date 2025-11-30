@@ -1,0 +1,14 @@
+{
+	pad_top = 30
+	pad_sides = 20
+	pad_bottom = 10
+	panel_pad = 64
+	main_panel_col = $contentBackgroundCol
+	bottom_panel_height = 73
+	name_banner_y = -42
+	name_banner_height = 55
+	graphic_texture = "comp_graphic"
+	graphic_y = -30
+	graphic_width = 1.122
+	graphic_height = 0.915
+}

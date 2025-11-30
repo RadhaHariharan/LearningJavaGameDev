@@ -1,0 +1,15 @@
+ITEM = {
+	stacks = true
+	price = 110
+	nameId = pine_logs_name
+	components = [
+		holdable = {
+		}
+		log = {
+		}
+		item_mesh = {
+			type_id = model_file
+			model_file = logMesh.cba
+		}
+	]		
+}

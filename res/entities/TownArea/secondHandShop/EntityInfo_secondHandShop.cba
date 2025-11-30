@@ -1,0 +1,17 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			scale = 1
+			additive = false
+			modelFile = SecondHandShop.cba
+		}
+	]
+}
+PICKING = {
+}
+SHOP = {
+	shopId = second_hand_shop
+}

@@ -1,0 +1,46 @@
+ITEM = {
+	stacks = false
+	price = 340
+	nameId = sledge_hammer_name
+	shop_info = {
+		shop_id = toolShop
+		category = tools
+	}
+	components = [
+	    speed = {
+        }
+		sledge_hammer = {
+		}
+		upgradable = {
+			upgrades = [
+				speed_upgrade = {
+					basePrice = 20
+					priceIncrease = 2.3
+				}
+			]
+		}
+		icon_creator = {
+			rotation_preset = tool
+			parts = [
+				main = {
+					mesh_options = [
+						{
+							model_file = hammerModel
+						}
+					]
+				}
+			]
+		}
+		icon_upgrader = {
+			upgrade_info = {
+				part_upgrades = [
+					{
+						part_id = main
+						upgrade_id = speed_upgrade
+						tier_colours = null
+					}
+				]
+			}
+		}
+	]	
+}

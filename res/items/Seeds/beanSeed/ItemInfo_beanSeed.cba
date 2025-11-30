@@ -1,0 +1,16 @@
+ITEM = {
+	stacks = true
+	price = 190
+	nameId = 158
+	shopId = seedShop
+	components = [
+		seed = {
+			blueprintId = beanPlant
+		}
+		containable = {
+			colour = 0.8;0.232662;0.232662
+			linear_colour = true
+			mesh_id = spheres
+		}
+	]	
+}

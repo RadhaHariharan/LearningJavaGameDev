@@ -1,0 +1,12 @@
+ITEM = {
+	stacks = false
+	price = 9999
+	nameId = cup_trophy_name
+	components = [
+		object = {
+			blueprintId = cup
+			version = 0.5.0
+			isRare = true
+		}
+	]	
+}

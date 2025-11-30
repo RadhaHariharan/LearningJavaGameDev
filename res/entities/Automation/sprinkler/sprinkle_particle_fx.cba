@@ -1,0 +1,46 @@
+particleSystem = {
+	type = emitter
+	settings = {
+		type = quad
+		texture = waterBlob
+		pps = 100
+		ppp = 432
+		components = [
+			{
+				type = LIFE_LENGTH
+				averageLife = 0.4
+				std = 0.1
+			}
+			{
+				type = FADE
+				fadeOutStart = 0.7
+			}
+			{
+				type = SQUARE_SPAWN
+				width = 0.4
+				height = 0.4
+				normal = 0;1;0
+			}
+			{
+				type = GRAVITY
+				gravity = -10
+			}
+			{
+				type = SPEED
+				initialDirection = 0;1;0
+				angle = 70
+				initialSpeed = 5.5
+				speedStd = 0.07
+			}
+			{
+				type = OFFSET
+				offset = 0;0.15;0
+			}
+			{
+				type = SIZE
+				averageSize = 0.2
+				std = 0.15
+			}
+		]
+	}
+}

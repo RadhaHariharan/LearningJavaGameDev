@@ -1,0 +1,12 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			scale = 1
+			additive = false
+			modelFile = Cart.cba
+		}
+	]
+}

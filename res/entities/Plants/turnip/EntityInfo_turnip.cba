@@ -1,0 +1,62 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = turnip0.cba
+		}
+		{
+			modelFile = turnip1.cba
+		}
+		{
+			modelFile = turnip2.cba
+		}
+	]
+}
+PICKING = {
+}
+INFO = {
+	name = 40
+	showName = true
+}
+TILE_OBJECT = {
+	size = 1
+	terrainType = soil
+}
+SEED = {
+	germinationTime = 24
+}
+HEALTH = {
+	healthDownTime = 120
+}
+GROWTH = {
+	modelStages = 1;2
+	growTime = 150
+}
+HARVESTABLE = {
+	itemId = turnip
+	veg_particle_id = turnipVegParticle
+	effect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplode.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.275951;0.477115;0.10694
+			}
+		]
+	}
+}
+WATER_REQ = {
+	dryOutTime = 64
+}
+WEEDS_REQ = {
+	weedTime = 200
+}
+AGE = {
+}

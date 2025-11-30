@@ -1,0 +1,53 @@
+particleSystem = {
+	type = emitter
+	settings = {
+		type = mesh
+		model = stick.cba
+		pps = 2
+		ppp = 432
+		components = [
+			{
+				type = LIFE_LENGTH
+				averageLife = 0.5
+				std = 0.1
+			}
+			{
+				type = SPHERE_SPAWN
+				radius = 0.2
+			}
+			{
+				type = GRAVITY
+				gravity = -22
+			}
+			{
+				type = COLOUR
+				colour = 0.601883;0.265664;0.091552
+			}
+			{
+				type = ROTATE_3D
+				rotateSpeed = 500
+			}
+			{
+				type = FADE
+				fadeInEnd = 0.07
+				fadeOutStart = 0.85
+			}
+			{
+				type = OFFSET
+				offset = 0;0;0
+			}
+			{
+				type = SIZE
+				averageSize = 1.2
+				std = 0.1
+			}
+			{
+				type = SPEED
+				initialDirection = 0;1;0
+				angle = 100
+				initialSpeed = 4
+				speedStd = 0.2
+			}
+		]
+	}
+}

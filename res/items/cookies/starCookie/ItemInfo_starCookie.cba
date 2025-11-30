@@ -1,0 +1,14 @@
+ITEM = {
+	stacks = false
+	price = 250
+	nameId = star_cookie_name
+	components = [
+		edible_buff = {
+			description = star_cookie_desc
+			duration = 20
+			buff_effect = {
+				id = ensure_quality_buff
+			}
+		}
+	]		
+}

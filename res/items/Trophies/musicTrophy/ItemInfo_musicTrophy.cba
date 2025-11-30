@@ -1,0 +1,12 @@
+ITEM = {
+	stacks = false
+	price = 9999
+	nameId = 169
+	components = [
+		object = {
+			blueprintId = musicTrophy
+			version = 0.4.1
+			isRare = true
+		}
+	]	
+}

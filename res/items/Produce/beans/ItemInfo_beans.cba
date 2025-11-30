@@ -1,0 +1,16 @@
+ITEM = {
+	stacks = true
+	price = 9
+	nameId = 157
+	description = produce_desc
+	components = [
+		holdable = {
+		}
+		produce = {
+			premium_price_extra = 10
+			category = vine_veg
+		}
+		compostable = {
+		}
+	]	
+}

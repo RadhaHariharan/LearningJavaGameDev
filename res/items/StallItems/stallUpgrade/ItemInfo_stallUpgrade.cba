@@ -1,0 +1,17 @@
+ITEM = {
+	stacks = false
+	price = 580
+	nameId = stall_upgrade_kit
+	description = upgrade_kit_desc
+	shops_info = [
+		{
+			shop_id = stallShop
+			price_increase = 2.1
+		}
+	]
+	components = [
+		usable = {
+			tool_id = stall_tier_upgrading
+		}
+	]	
+}

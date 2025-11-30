@@ -1,0 +1,15 @@
+ITEM = {
+	stacks = false
+	price = 250
+	nameId = double_harvest_buff_name
+	components = [
+		edible_buff = {
+			description = double_harvest_buff_desc
+			duration = 15
+			buff_effect = {
+				id = multi_harvest_buff
+				multiplier = 2
+			}
+		}
+	]		
+}

@@ -1,0 +1,13 @@
+ITEM = {
+	stacks = true
+	price = 900
+	nameId = plain_medal_name
+	components = [
+		holdable = {
+		}
+		medal = {
+			produce_id = beans
+			colour = #81c15d
+		}
+	]	
+}

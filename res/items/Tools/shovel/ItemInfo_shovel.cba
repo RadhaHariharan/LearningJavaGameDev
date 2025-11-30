@@ -1,0 +1,90 @@
+ITEM = {
+	stacks = false
+	price = 100
+	nameId = 17
+	shop_info = {
+		shop_id = toolShop
+		category = tools
+	}
+	components = [
+	    range = {
+        }
+        speed = {
+        }
+		dig = {
+		}
+		upgradable = {
+			upgrades = [
+				range_upgrade = {
+					basePrice = 20
+					priceIncrease = 2.2
+				}
+				speed_upgrade = {
+					basePrice = 11
+					priceIncrease = 2.1
+				}
+			]
+		}
+		icon_creator = {
+			rotation_preset = tool
+			parts = [
+				handle = {
+					mesh_options = [
+						{
+							model_file = handle0
+						}
+						{
+							model_file = handle1
+						}
+						{
+							model_file = handle2
+						}
+						{
+							model_file = handle3
+						}
+					]
+				}
+				head = {
+					parent_id = handle
+					local_offset = 0;1.03;0
+					mesh_options = [
+						{
+							model_file = head0
+						}
+						{
+							model_file = head1
+						}
+						{
+							model_file = head2
+						}
+						{
+							model_file = head3
+						}
+					]
+				}
+			]
+		}
+		icon_upgrader = {
+			upgrade_info = {
+				main_colour_upgrade = {
+					upgrade_id = range_upgrade
+					tier_colours = #6B6160;#6B6160;#939393;#939393;#46a2bb
+				}
+				part_upgrades = [
+					{
+						part_id = head
+						upgrade_id = range_upgrade
+						tier_meshes = 0;1;1;2;2;3
+						tier_colours = null
+					}
+					{
+						part_id = handle
+						upgrade_id = speed_upgrade
+						tier_meshes = 0;1;2;3
+						tier_colours = null;null;null;null;#c59b51
+					}
+				]
+			}
+		}
+	]	
+}

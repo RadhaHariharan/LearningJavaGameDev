@@ -1,0 +1,14 @@
+ITEM = {
+	stacks = true
+	price = 300
+	nameId = apple_sapling_name
+	description = blueberry_bush_desc
+	shop_info = {
+		shop_id = seedShop
+	}
+	components = [
+		seed = {
+			blueprintId = appleTree
+		}
+	]
+}

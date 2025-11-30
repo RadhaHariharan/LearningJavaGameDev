@@ -1,0 +1,27 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = stick.cba
+		}
+		{
+			modelFile = BrokenCane.cba
+		}
+	]
+}
+INFO = {
+	show_entity_info = false
+}
+TILE_OBJECT = {
+	size = 1
+	isBlock = true
+	terrainType = soil
+}
+PICKING = {
+	name = 114
+}
+SUPPORT_POLE = {
+	itemId = woodenStake
+}

@@ -1,0 +1,7 @@
+{
+	text_colour = $mainCol
+	item_width = 90
+	item_height = 94
+	min_inner_padding = 15
+	grid_top_pad = 50
+}

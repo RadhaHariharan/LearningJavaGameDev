@@ -1,0 +1,16 @@
+STANDARD = {
+	save = false
+}
+RENDER = {
+	models = [
+		{
+			scale = 0.915
+			additive = false
+			modelFile = collection.cba
+		}
+	]
+}
+PICKING = {
+}
+ON_CLICK = {
+}

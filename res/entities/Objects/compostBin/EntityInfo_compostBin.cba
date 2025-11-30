@@ -1,0 +1,82 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = bin0.cba
+		}
+		{
+			modelFile = heap1.cba
+		}
+		{
+			modelFile = heap2.cba
+		}
+		{
+			modelFile = heap3.cba
+		}
+		{
+			modelFile = heap4.cba
+		}
+		{
+			modelFile = lid.cba
+		}
+		{
+			modelFile = bin1.cba
+		}
+		{
+			modelFile = bin2.cba
+		}
+		{
+			modelFile = bin3.cba
+		}
+		{
+			modelFile = bin4.cba
+		}
+	]
+	parts = [
+		main = {
+			startShown = true
+			useMainTransform = true
+			defaultMesh = 0
+		}
+	]
+}
+TILE_OBJECT = {
+	size = 1
+	isBlock = true
+	terrainType = grass
+}
+PICKING = {
+	name = 65
+}
+INFO = {
+}
+COMPOST_BIN = {
+	capacity = 100
+	emptyIndex = 0
+	startMeshIndex = 6
+	meshStageCount = 4
+	dockingPoints = [
+		{
+			direction = WEST
+			allTiles = true
+		}
+		{
+			direction = EAST
+			indices = 0
+		}
+	]
+}
+COMPOST_HEAP = {
+	capacity = 100
+	renderPartId = main
+	startModelIndex = 0
+	modelStageCount = 5
+	tarpModelStage = 5
+}
+DESTRUCTIBLE = {
+	item_id = compostBin
+	retrieve_chance = 1
+	base_duration = 2
+}

@@ -1,0 +1,9 @@
+ITEM = {
+	stacks = true
+	price = 1
+	nameId = 124
+	components = [
+		holdable = {
+		}
+	]	
+}

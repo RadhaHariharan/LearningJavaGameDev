@@ -1,0 +1,13 @@
+ITEM = {
+	stacks = true
+	price = 5
+	nameId = 23
+	shop_info = {
+		shop_id = toolShop
+		category = paths
+	}
+	components = [
+		turf = {
+		}
+	]
+}

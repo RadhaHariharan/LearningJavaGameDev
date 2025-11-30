@@ -1,0 +1,66 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = leek0.cba
+		}
+		{
+			modelFile = leek1.cba
+		}
+		{
+			modelFile = leek2.cba
+		}
+		{
+			modelFile = leek3.cba
+		}
+	]
+}
+PICKING = {
+}
+INFO = {
+	name = 108
+	showName = true
+}
+TILE_OBJECT = {
+	size = 1
+	terrainType = soil
+}
+SEED = {
+	germinationTime = 42
+}
+HEALTH = {
+	healthDownTime = 300
+}
+GROWTH = {
+	modelStages = 1;2;3
+	growTime = 490
+}
+HARVESTABLE = {
+	itemId = leek
+	effect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplode.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.258904;0.685714;0.231249
+			}
+		]
+	}
+}
+WATER_REQ = {
+	dryOutTime = 156
+}
+WEEDS_REQ = {
+	influence = 1
+	weedTime = 459
+}
+AGE = {
+	harvestWindowTime = 450
+}

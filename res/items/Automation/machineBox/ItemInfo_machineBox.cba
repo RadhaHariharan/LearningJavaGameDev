@@ -1,0 +1,14 @@
+ITEM = {
+	stacks = true
+	price = 400
+	nameId = machine_box_name
+	shop_info = {
+		shop_id = toolShop
+		category = production
+	}
+	components = [
+		object = {
+			blueprintId = machineBox
+		}
+	]	
+}

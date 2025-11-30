@@ -1,0 +1,29 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			scale = 1
+			additive = false
+			modelFile = Flower.cba
+		}
+	]
+}
+DECORATION = {
+	radius = 0.2
+	deathEffect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplode.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.7;0.7;0.7
+			}
+		]
+	}
+}

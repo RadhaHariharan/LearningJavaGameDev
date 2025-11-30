@@ -1,0 +1,48 @@
+ITEM = {
+	stacks = false
+	price = 80
+	nameId = 16
+	shop_info = {
+		shop_id = toolShop
+		category = tools
+	}
+	components = [
+		range = {
+        }
+        speed = {
+        }
+		harvester = {
+		}
+		upgradable = {
+			upgrades = [
+				range_upgrade = {
+					basePrice = 37
+					priceIncrease = 2.3
+				}
+				speed_upgrade = {
+					basePrice = 20
+					priceIncrease = 2.3
+				}
+			]
+		}
+		icon_creator = {
+			rotation_preset = tool
+			single_part_model_ids = fork0;fork1;fork2;fork3;fork4;fork5;fork6;fork7
+		}
+		icon_upgrader = {
+			upgrade_info = {
+				main_colour_upgrade = {
+					upgrade_id = speed_upgrade
+					colour_set = speed_colours
+				}
+				part_upgrades = [
+					{
+						part_id = main
+						upgrade_id = range_upgrade
+						tier_colours = null
+					}
+				]
+			}
+		}
+	]	
+}

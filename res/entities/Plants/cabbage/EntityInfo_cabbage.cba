@@ -1,0 +1,67 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = cabbage0.cba
+		}
+		{
+			modelFile = cabbage1.cba
+		}
+		{
+			modelFile = cabbage2.cba
+		}
+	]
+}
+PICKING = {
+}
+INFO = {
+	name = 35
+	showName = true
+}
+TILE_OBJECT = {
+	size = 1
+	terrainType = soil
+}
+SEED = {
+	germinationTime = 30
+}
+HEALTH = {
+	healthDownTime = 200
+}
+GROWTH = {
+	modelStages = 1;2
+	growTime = 300
+}
+HARVESTABLE = {
+	itemId = cabbage
+	veg_particle_id = cabbageVegParticle
+	effect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplode.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.299122;0.521428;0.101617
+			}
+		]
+	}
+}
+WATER_REQ = {
+	dryOutTime = 108
+}
+SOIL_QUALITY_REQ = {
+	baseValue = 0.6
+}
+WEEDS_REQ = {
+	influence = 1.0
+	weedTime = 300
+}
+AGE = {
+	harvestWindowTime = 300
+}

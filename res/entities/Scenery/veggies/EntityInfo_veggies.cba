@@ -1,0 +1,18 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = Sphere.cba
+		}
+	]
+}
+INFO = {
+	show_entity_info = false
+}
+TILE_OBJECT = {
+	size = 1
+	isBlock = true
+	terrainType = grass
+}

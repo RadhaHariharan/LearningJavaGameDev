@@ -1,0 +1,20 @@
+mesh = {
+	bounds = {
+		xzRadius = 26.97353
+		height = 0.0
+	}
+	vertexCount = 3
+	polyCount = 1
+	indices = 0;1;2
+	sections = [
+		{
+			id = Grass
+			colour = 0.377645;0.438543;0.12693
+			materialFactor = 0.0
+			specularFactor = 0.0
+			shinyness = 7.8125
+			flexibility = 0.0
+			vertices = -19.073166;0.0;19.073166;-0.0;1.0;-0.0;19.073166;0.0;19.073166;-0.0;1.0;-0.0;19.073166;0.0;-19.073166;-0.0;1.0;-0.0
+		}
+	]
+}

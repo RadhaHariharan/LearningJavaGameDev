@@ -1,0 +1,25 @@
+ITEM = {
+	stacks = true
+	price = 215
+	nameId = 108
+	components = [
+		holdable = {
+		}
+		produce = {
+			category = alliums
+		}
+		compostable = {
+		}
+		containable = {
+			colour = #7a9b6d
+			linear_colour = false
+			mesh_id = leeks
+		}
+		item_mesh = {
+			type_id = entity_reference
+			entity_id = leekPlant
+			mesh_index = 3
+			pivot_height = 0.3
+		}
+	]		
+}

@@ -1,0 +1,18 @@
+ITEM = {
+	stacks = true
+	price = 21
+	nameId = 99
+	shop_info = {
+		shop_id = seedShop
+	}
+	components = [
+		seed = {
+			blueprintId = Beetroot
+		}
+		containable = {
+			colour = 0.3;0.112551;0.059777
+			linear_colour = true
+			mesh_id = round_seeds
+		}
+	]	
+}

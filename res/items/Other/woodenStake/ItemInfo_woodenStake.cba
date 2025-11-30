@@ -1,0 +1,14 @@
+ITEM = {
+	stacks = true
+	price = 105
+	nameId = 114
+	shop_info = {
+		shop_id = toolShop
+		category = supports
+	}
+	components = [
+		object = {
+			blueprintId = woodenStake
+		}
+	]
+}

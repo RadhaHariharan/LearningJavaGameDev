@@ -1,0 +1,66 @@
+particleSystem = {
+	type = emitter
+	settings = {
+		type = mesh
+		model = blob.cba
+		pps = 17
+		ppp = 432
+		components = [
+			{
+				type = LIFE_LENGTH
+				averageLife = 0.6
+				std = 0.3
+			}
+			{
+				type = CHIMNEY_SPAWN
+				radius = 1
+				height = 0.5
+			}
+			{
+				type = OFFSET
+				offset = 0;0.5;0
+			}
+			{
+				type = GRAVITY
+				gravity = -1
+			}
+			{
+				type = DRAG
+				drag = 3.8
+			}
+			{
+				type = COLOUR
+				colour = 0.85;0.73;0.65
+			}
+			{
+				type = ROTATE_3D
+				rotateSpeed = 100
+			}
+			{
+				type = FADE
+				fadeInEnd = 0.1
+				baseAlpha = 0.6
+				fadeOutStart = 0.5
+			}
+			{
+				type = HEIGHT_FADE
+				radius = 0.15
+				fade_height_start = 0.3
+				fade_height_end = 0
+			}
+			{
+				type = SIZE
+				averageSize = 0.2
+				std = 0.15
+			}
+			{
+				type = SPEED
+				isLinkedToOffset = true
+				isHorizontalOnly = true
+				angle = 15
+				initialSpeed = 3.5
+				speedStd = 0.1
+			}
+		]
+	}
+}

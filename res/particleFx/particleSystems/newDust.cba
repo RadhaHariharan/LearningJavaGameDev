@@ -1,0 +1,59 @@
+particleSystem = {
+	type = emitter
+	settings = {
+		type = mesh
+		model = blob.cba
+		pps = 6
+		components = [
+			{
+				type = LIFE_LENGTH
+				averageLife = 1
+			}
+			{
+				type = SQUARE_SPAWN
+				width = 1
+				height = 1
+				normal = 0;1;0
+			}
+			{
+				type = GRAVITY
+				gravity = -0
+			}
+			{
+				type = SPEED
+				initialDirection = 0;1;0
+				angle = 90
+				initialSpeed = 2
+				speedStd = 0.0
+			}
+			{
+				type = ROTATE_3D
+				rotateSpeed = 50
+			}
+			{
+				type = DRAG
+				drag = 3.3
+			}
+			{
+				type = FADE
+				baseAlpha = 0.5
+				fadeOutStart = 0.6
+				fadeInEnd = 0.1
+			}
+			{
+				type = SCALE_UP
+				startScale = 0.4
+			}
+			{
+				type = SIZE
+				averageSize = 0.45
+				std = 0.15
+			}
+			{
+				type = COLOUR
+				colourVarName = dustColour
+				colour = #836f3f
+			}
+		]
+	}
+}

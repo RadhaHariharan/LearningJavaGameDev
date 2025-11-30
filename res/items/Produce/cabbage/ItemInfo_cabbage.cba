@@ -1,0 +1,25 @@
+ITEM = {
+	stacks = true
+	price = 110
+	nameId = 6
+	components = [
+		holdable = {
+		}
+		produce = {
+			category = brassicas
+		}
+		compostable = {
+		}
+		containable = {
+			colour = 0.046478;0.21049;0.037909
+			linear_colour = true
+			mesh_id = big_spheres
+		}
+		item_mesh = {
+			pivot_height = 0.25
+			type_id = entity_reference
+			entity_id = cabbage
+			mesh_index = 2
+		}
+	]		
+}

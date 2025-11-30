@@ -1,0 +1,14 @@
+ITEM = {
+	stacks = true
+	price = 1585
+	nameId = sprinkler_name
+	shop_info = {
+		shop_id = toolShop
+		category = production
+	}
+	components = [
+		object = {
+			blueprintId = sprinkler
+		}
+	]	
+}

@@ -1,0 +1,13 @@
+ITEM = {
+	stacks = false
+	price = 450
+	nameId = corn_boost
+	components = [
+		usable = {
+			tool_id = marketing_applying
+		}
+		marketing_item = {
+			plan_id = corn_boost
+		}
+	]	
+}

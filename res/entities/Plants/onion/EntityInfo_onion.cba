@@ -1,0 +1,61 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = onion0.cba
+		}
+		{
+			modelFile = onion1.cba
+		}
+		{
+			modelFile = onion2.cba
+		}
+	]
+}
+PICKING = {
+}
+INFO = {
+	name = onion_plant_name
+	showName = true
+}
+TILE_OBJECT = {
+	size = 1
+	terrainType = soil
+}
+SEED = {
+	germinationTime = 24
+}
+HEALTH = {
+	healthDownTime = 120
+}
+GROWTH = {
+	modelStages = 1;2
+	growTime = 150
+}
+HARVESTABLE = {
+	itemId = onion
+	effect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplode.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.200792;0.421428;0.065203
+			}
+		]
+	}
+}
+WATER_REQ = {
+	dryOutTime = 64
+}
+WEEDS_REQ = {
+	weedTime = 200
+}
+AGE = {
+}

@@ -1,0 +1,12 @@
+ITEM = {
+	stacks = true
+	price = 45
+	nameId = 115
+	shopId = toolShop
+	description = fence_desc
+	components = [
+		connectObject = {
+			blueprintId = rusticFence
+		}
+	]
+}

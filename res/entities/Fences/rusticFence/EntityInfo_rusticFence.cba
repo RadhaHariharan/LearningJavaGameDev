@@ -1,0 +1,45 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = Fence0.cba
+		}
+		{
+			modelFile = Fence1.cba
+		}
+		{
+			modelFile = Fence2a.cba
+		}
+		{
+			modelFile = Fence3.cba
+		}
+		{
+			modelFile = Fence4.cba
+		}
+		{
+			modelFile = Fence2b.cba
+		}
+	]
+}
+TILE_OBJECT = {
+	size = 1
+	isBlock = true
+	terrainType = grass
+}
+PICKING = {
+}
+CONNECTOR = {
+	models = 0;1;2;3;4;5
+	connectionRule = {
+		typeId = entity_connection
+		connectingIds = rusticFence
+	}
+}
+DESTRUCTIBLE = {
+	item_id = fencePost
+	retrieve_chance = 0.7
+	particle_spawn_radius = 0.2
+	base_duration = 0.8
+}

@@ -1,0 +1,27 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = well2.cba
+		}
+	]
+}
+INFO = {
+	show_entity_info = false
+}
+TILE_OBJECT = {
+	size = 2
+	isBlock = true
+	terrainType = grass
+}
+PICKING = {
+}
+WATER_SOURCE = {
+}
+DESTRUCTIBLE = {
+	item_id = well
+	retrieve_chance = 1
+	base_duration = 2
+}

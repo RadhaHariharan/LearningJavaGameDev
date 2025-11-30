@@ -1,0 +1,10 @@
+WEED = {
+	nameId = 86
+	dormantTime = 15
+	fullInfectionTime = 200
+	weedScale = 0.15
+	weedGrowthTime = 0.6
+	weedCount = 10
+	removalChance = 0.5
+	spreadTime = 50
+}

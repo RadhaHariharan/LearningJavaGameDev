@@ -1,0 +1,66 @@
+ITEM = {
+	stacks = false
+	price = 210
+	nameId = 150
+	shop_info = {
+		shop_id = toolShop
+		category = tools
+	}
+	components = [
+	    range = {
+        }
+        speed = {
+        }
+		path_sweeper = {
+		}
+		upgradable = {
+			upgrades = [
+				range_upgrade = {
+					basePrice = 90
+					priceIncrease = 2.2
+				}
+				speed_upgrade = {
+					basePrice = 100
+					priceIncrease = 2.1
+				}
+			]
+		}
+		icon_creator = {
+			rotation_preset = tool
+			parts = [
+				main = {
+					mesh_options = [
+						{
+							model_file = broom0
+						}
+						{
+							model_file = broom1
+						}
+						{
+							model_file = broom2
+						}
+						{
+							model_file = broom3
+						}
+					]
+				}
+			]
+		}
+		icon_upgrader = {
+			upgrade_info = {
+				main_colour_upgrade = {
+					upgrade_id = speed_upgrade
+					tier_colours = #6B6160;#6B6160;#939393;#939393;#46a2bb
+				}
+				part_upgrades = [
+					{
+						part_id = main
+						upgrade_id = range_upgrade
+						tier_meshes = 0;1;2;3
+						tier_colours = null
+					}
+				]
+			}
+		}
+	]	
+}

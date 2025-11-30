@@ -1,0 +1,27 @@
+ITEM = {
+	stacks = true
+	price = 7
+	nameId = 112
+	description = produce_desc
+	components = [
+		holdable = {
+		}
+		produce = {
+			premium_price_extra = 50
+			category = berries
+		}
+		compostable = {
+		}
+		edible = {
+		}
+		containable = {
+			colour = 0.072793;0.308122;0.8
+			linear_colour = true
+			mesh_id = round_seeds
+		}
+		item_mesh = {
+			type_id = model_file
+			model_file = blue.cba
+		}
+	]		
+}

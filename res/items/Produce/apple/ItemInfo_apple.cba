@@ -1,0 +1,23 @@
+ITEM = {
+	stacks = true
+	price = 85
+	nameId = apple_name
+	description = produce_desc
+	components = [
+		holdable = {
+		}
+		produce = {
+			premium_price_extra = 50
+			category = fruit
+		}
+		containable = {
+			colour = 0.72793;0.2;0.2
+			linear_colour = false
+			mesh_id = spheres
+		}
+		item_mesh = {
+			type_id = model_file
+			model_file = model.cba
+		}
+	]		
+}

@@ -1,0 +1,43 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = oak0.cba
+		}
+		{
+			modelFile = oak1.cba
+		}
+		{
+			modelFile = FatTree.cba
+		}
+	]
+}
+TILE_OBJECT = {
+	size = 2
+	terrainType = grass
+}
+PICKING = {
+}
+INFO = {
+	name = oak_tree_name
+	showName = true
+}
+GROWTH = {
+	modelStages = 0;1;2
+	growTime = 1800
+}
+TREE = {
+	log_item_id = oakLogs
+	sapling_item_id = oakSapling
+	average_log_count = 6
+	tier = 1
+	trunk_radius = 0.3
+	leaf_colour = 0.450785;0.62396;0.111933
+	leaf_elipsoid_radius_y = 1.14
+	leaf_elipsoid_radius_xz = 1
+	leaf_elipsoid_center = 0;2.53;0
+}
+LEAF_DROP = {
+}

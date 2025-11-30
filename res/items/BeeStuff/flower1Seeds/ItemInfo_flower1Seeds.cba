@@ -1,0 +1,22 @@
+ITEM = {
+	stacks = true
+	price = 50
+	nameId = flower_1_seeds
+	description = bee_flower_desc
+	shopId = animal_shop
+	components = [
+		seed = {
+			blueprintId = flowerTier1
+		}
+		containable = {
+			colour = 0.072831;0.043369;0.036944
+			linear_colour = true
+			mesh_id = seeds
+		}
+		item_mesh = {
+			type_id = model_file
+			model_file = seed.cba
+			duplicates_count = 2
+		}
+	]	
+}

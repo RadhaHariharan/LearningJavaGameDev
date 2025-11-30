@@ -1,0 +1,16 @@
+ITEM = {
+	stacks = true
+	price = 80
+	nameId = maple_syrup
+	components = [
+		holdable = {
+		}
+		produce = {
+			category = condiments
+		}
+		item_mesh = {
+			type_id = model_file
+			model_file = mesh.cba
+		}
+	]		
+}

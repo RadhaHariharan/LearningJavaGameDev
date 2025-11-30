@@ -1,0 +1,63 @@
+particleSystem = {
+	type = emitter
+	settings = {
+		type = mesh
+		model = squashBlob.cba
+		pps = 190
+		ppp = 432
+		components = [
+			{
+				type = LIFE_LENGTH
+				averageLife = 1.5
+				std = 0.2
+			}
+			{
+				type = CUBOID_CHIMNEY_SPAWN
+				cuboid_x_length = 1
+				cuboid_y_length = 1
+				cuboid_z_length = 1
+			}
+			{
+				type = OFFSET
+				offset = 0;0;0
+			}
+			{
+				type = GRAVITY
+				gravity = -14
+			}
+			{
+				type = COLOUR
+				colour = 0.8;0.458;0.047
+			}
+			{
+				type = ROTATE_3D
+				rotateSpeed = 700
+			}
+			{
+				type = FADE
+				fadeInEnd = 0.1
+				baseAlpha = 1
+				fadeOutStart = 0.8
+			}
+			{
+				type = HEIGHT_FADE
+				radius = 0.15
+				fade_height_start = 0.3
+				fade_height_end = 0
+			}
+			{
+				type = SIZE
+				averageSize = 0.23
+				std = 0.25
+			}
+			{
+				type = SPEED
+				isLinkedToOffset = true
+				isHorizontalOnly = true
+				angle = 15
+				initialSpeed = 4
+				speedStd = 0.25
+			}
+		]
+	}
+}

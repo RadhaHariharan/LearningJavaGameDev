@@ -1,0 +1,29 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			scale = 0.9
+			additive = false
+			modelFile = daisy.cba
+		}
+	]
+}
+DECORATION = {
+	radius = 0.2
+	deathEffect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplodeCute.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.7;0.7;0.7
+			}
+		]
+	}
+}

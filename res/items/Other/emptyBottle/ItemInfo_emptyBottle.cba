@@ -1,0 +1,13 @@
+ITEM = {
+	stacks = true
+	price = 10
+	nameId = empty_bottle_name
+	shop_info = {
+		shop_id = toolShop
+		category = production
+	}
+	components = [
+		empty_bottle = {
+		}
+	]	
+}

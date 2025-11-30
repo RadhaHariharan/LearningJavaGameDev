@@ -1,0 +1,12 @@
+ITEM = {
+	stacks = false
+	price = 9999
+	nameId = 196
+	components = [
+		object = {
+			blueprintId = snowman
+			version = 0.4.4
+			isRare = true
+		}
+	]	
+}

@@ -1,0 +1,18 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			scale = 1
+			additive = false
+			modelFile = Shop.cba
+		}
+	]
+}
+PICKING = {
+	name = 18
+}
+SHOP = {
+	shopId = groceries
+}

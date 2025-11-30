@@ -1,0 +1,12 @@
+ITEM = {
+	stacks = false
+	price = 9999
+	nameId = 141
+	components = [
+		object = {
+			blueprintId = sundial
+			version = 0.3.6
+			isRare = true
+		}
+	]	
+}

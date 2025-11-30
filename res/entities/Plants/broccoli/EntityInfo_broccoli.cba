@@ -1,0 +1,69 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = broccoli0.cba
+		}
+		{
+			modelFile = broccoli1.cba
+		}
+		{
+			modelFile = broccoli2.cba
+		}
+		{
+			modelFile = broccoli3.cba
+		}
+	]
+}
+TILE_OBJECT = {
+	size = 1
+	terrainType = soil
+}
+PICKING = {
+}
+INFO = {
+	name = 155
+	showName = true
+}
+SEED = {
+	germinationTime = 35
+}
+HEALTH = {
+	healthDownTime = 200
+}
+GROWTH = {
+	modelStages = 1;2;3
+	growTime = 350
+}
+HARVESTABLE = {
+	itemId = broccoli
+	effect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplode.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.035349;0.085701;0.055873
+			}
+		]
+	}
+}
+WATER_REQ = {
+	dryOutTime = 121
+}
+SOIL_QUALITY_REQ = {
+	baseValue = 0.6
+}
+WEEDS_REQ = {
+	influence = 0.2
+	weedTime = 347
+}
+AGE = {
+	harvestWindowTime = 330
+}

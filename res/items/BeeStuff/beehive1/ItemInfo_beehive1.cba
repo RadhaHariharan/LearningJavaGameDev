@@ -1,0 +1,11 @@
+ITEM = {
+	stacks = true
+	price = 500
+	nameId = beehive_1_name
+	shopId = animal_shop
+	components = [
+		object = {
+			blueprintId = beehive1
+		}
+	]	
+}

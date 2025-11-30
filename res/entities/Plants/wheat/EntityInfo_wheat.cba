@@ -1,0 +1,66 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = wheatSeed.cba
+		}
+		{
+			modelFile = wheatYoung.cba
+		}
+		{
+			modelFile = wheatGrown.cba
+		}
+	]
+}
+PICKING = {
+}
+INFO = {
+	name = 33
+	showName = true
+}
+TILE_OBJECT = {
+	size = 1
+	terrainType = soil
+}
+SEED = {
+	germinationTime = 15
+}
+HEALTH = {
+	healthDownTime = 60
+}
+GROWTH = {
+	modelStages = 1;2
+	growTime = 40
+}
+HARVESTABLE = {
+	itemId = wheat
+	fullHealthStarChance = 0.15
+	zeroChanceHealth = 0.2
+	effect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplode.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.614615;0.602612;0.111221
+			}
+		]
+	}
+}
+AGE = {
+	harvestWindowTime = 100
+	ageDecreaseTime = 100
+}
+WATER_REQ = {
+	dryOutTime = 54
+}
+WEEDS_REQ = {
+	weedTime = 172
+	influence = 0.7
+}

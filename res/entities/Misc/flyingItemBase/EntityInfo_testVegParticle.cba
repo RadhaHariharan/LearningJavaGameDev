@@ -1,0 +1,12 @@
+STANDARD = {
+	save = false
+}
+RENDER = {
+	models = [
+		{
+			modelFile = carrot2.cba
+		}
+	]
+}
+FLYING_ITEM = {
+}

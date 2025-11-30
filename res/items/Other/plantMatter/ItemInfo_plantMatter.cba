@@ -1,0 +1,11 @@
+ITEM = {
+	stacks = true
+	price = 70
+	nameId = 89
+	components = [
+		holdable = {
+		}
+		compostable = {
+		}
+	]	
+}

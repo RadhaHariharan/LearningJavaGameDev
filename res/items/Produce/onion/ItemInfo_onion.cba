@@ -1,0 +1,22 @@
+ITEM = {
+	stacks = true
+	price = 39
+	nameId = onion_veg_name
+	components = [
+		holdable = {
+		}
+		produce = {
+			category = alliums
+		}
+		containable = {
+			colour = 0.748344;0.458644;0.165277
+			mesh_id = spheres
+		}
+		item_mesh = {
+			type_id = entity_reference
+			entity_id = onion
+			mesh_index = 2
+			pivot_height = 0.15
+		}
+	]		
+}

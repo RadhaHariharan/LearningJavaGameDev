@@ -1,0 +1,11 @@
+ITEM = {
+	stacks = true
+	price = 9
+	nameId = 98
+	shopId = toolShop
+	components = [
+		pathItem = {
+			terrainType = dirtPath
+		}
+	]
+}

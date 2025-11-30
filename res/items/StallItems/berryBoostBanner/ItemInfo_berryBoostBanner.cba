@@ -1,0 +1,13 @@
+ITEM = {
+	stacks = false
+	price = 450
+	nameId = berry_marketing_name
+	components = [
+		usable = {
+			tool_id = marketing_applying
+		}
+		marketing_item = {
+			plan_id = berries_boost
+		}
+	]	
+}

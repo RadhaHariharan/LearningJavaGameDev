@@ -1,0 +1,57 @@
+particleSystem = {
+	type = emitter
+	settings = {
+		type = mesh
+		model = stone.cba
+		pps = 8
+		ppp = 432
+		components = [
+			{
+				type = LIFE_LENGTH
+				averageLife = 0.5
+				std = 0.3
+			}
+			{
+				type = SQUARE_SPAWN
+				width = 0.8
+				height = 0.8
+				normal = 0;1;0
+			}
+			{
+				type = GRAVITY
+				gravity = -15
+			}
+			{
+				type = COLOUR
+				colour = 0.22;0.14;0.08
+				brightnessVariance = 0.1
+			}
+			{
+				type = ROTATE_3D
+				rotateSpeed = 400
+			}
+			{
+				type = FADE
+				fadeInEnd = 0.07
+				fadeOutStart = 0.85
+			}
+			{
+				type = SIZE
+				averageSize = 0.04
+				std = 0.3
+			}
+			{
+				type = TERRAIN_BOUNCE
+				damping = 0.5
+				floorHeight = -0.2
+			}
+			{
+				type = SPEED
+				initialDirection = 0;1;0
+				angle = 35
+				initialSpeed = 2.5
+				speedStd = 0.2
+			}
+		]
+	}
+}

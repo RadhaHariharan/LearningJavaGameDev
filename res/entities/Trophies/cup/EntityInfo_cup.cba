@@ -1,0 +1,21 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = cup.cba
+		}
+	]
+}
+TILE_OBJECT = {
+	size = 2
+	isBlock = true
+	terrainType = grass
+}
+PICKING = {
+}
+DESTRUCTIBLE = {
+	item_id = cup
+	retrieve_chance = 1
+}

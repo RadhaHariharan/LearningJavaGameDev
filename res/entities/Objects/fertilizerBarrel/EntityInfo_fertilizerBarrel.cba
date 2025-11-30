@@ -1,0 +1,66 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = cont0.cba
+		}
+		{
+			modelFile = cont1.cba
+		}
+		{
+			modelFile = cont2.cba
+		}
+		{
+			modelFile = cont3.cba
+		}
+		{
+			modelFile = cont4.cba
+		}
+		{
+			modelFile = cont2b.cba
+		}
+		{
+			modelFile = liquid.cba
+		}
+	]
+	parts = [
+		frame = {
+			startShown = true
+			useMainTransform = true
+			defaultMesh = 0
+		}
+		liquid = {
+			startShown = false
+			useMainTransform = false
+			defaultMesh = 6
+		}
+	]
+}
+TILE_OBJECT = {
+	size = 1
+	isBlock = true
+	terrainType = grass
+}
+PICKING = {
+}
+INFO = {
+	name = 131
+	showName = false
+}
+CONNECTOR = {
+	models = 0;1;2;3;4;5
+	renderPartId = frame
+}
+FERTILIZER_TUB = {
+	renderPartId = liquid
+	emptyMeshHeight = -0.9
+	capacity = 250
+}
+DESTRUCTIBLE = {
+	item_id = fertilizerBarrel
+	retrieve_chance = 1
+	particle_spawn_radius = 0.5
+	base_duration = 2
+}

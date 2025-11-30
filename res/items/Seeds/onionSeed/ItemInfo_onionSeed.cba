@@ -1,0 +1,16 @@
+ITEM = {
+	stacks = true
+	price = 17
+	nameId = onion_seeds_name
+	shopId = seedShop
+	components = [
+		seed = {
+			blueprintId = onion
+		}
+		containable = {
+			colour = 0.011885;0.012812;0.029094
+			linear_colour = true
+			mesh_id = seeds
+		}
+	]	
+}

@@ -1,0 +1,43 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = fir0.cba
+		}
+		{
+			modelFile = fir1.cba
+		}
+		{
+			modelFile = newFir.cba
+		}
+	]
+}
+TILE_OBJECT = {
+	size = 2
+	terrainType = grass
+}
+PICKING = {
+}
+INFO = {
+	name = pine_tree_name
+	showName = true
+}
+GROWTH = {
+	modelStages = 0;1;2
+	growTime = 1800
+}
+TREE = {
+	log_item_id = pineLogs
+	sapling_item_id = firSapling
+	average_log_count = 14
+	tier = 2
+	trunk_radius = 0.2
+	leaf_colour = 0.181164;0.401978;0.141263
+	leaf_elipsoid_radius_y = 1.773
+	leaf_elipsoid_radius_xz = 0.788
+	leaf_elipsoid_center = 0;2.37;0
+}
+LEAF_DROP = {
+}

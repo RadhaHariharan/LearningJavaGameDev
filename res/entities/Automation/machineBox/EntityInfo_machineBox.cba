@@ -1,0 +1,45 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = container.cba
+		}
+		{
+			modelFile = insides.cba
+		}
+	]
+	parts = [
+		frame = {
+			startShown = true
+			useMainTransform = true
+			defaultMesh = 0
+		}
+		contents = {
+			startShown = false
+			useMainTransform = false
+			defaultMesh = 1
+		}
+	]
+}
+TILE_OBJECT = {
+	size = 1
+	isBlock = true
+	blocks_soil = true
+	terrainType = grass
+}
+PICKING = {
+}
+INFO = {
+	name = machine_box_name
+	showName = true
+}
+CRATE = {
+	capacity = 200
+	empty_mesh_height = -1
+}
+DESTRUCTIBLE = {
+	item_id = machineBox
+	retrieve_chance = 1
+}

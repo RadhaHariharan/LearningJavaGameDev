@@ -1,0 +1,407 @@
+1;You have no produce in your inventory to sell.;Text in the shop when you have nothing to sell
+2;Sell All;Button text in shop
+3;Buy;Button text in shop
+4;Inventory;Inventory Title
+5;Paving Slabs;Paving Item Name
+6;Cabbage;Cabbage Item Name
+7;Carrot;Carrot Name
+8;Potato;Potato Name
+9;Turnip;Turnip Name
+10;Wheat;Wheat Name
+11;Cabbage Seed;Cabbage Seed Name
+12;Carrot Seed;Carrot seed name
+13;Potato Seed;Potato Seed name
+14;Turnip Seed;Turnip Seed name
+15;Wheat Seed;Wheat Seed name
+16;Harvesting Fork;Fork Name
+17;Shovel;Shovel name
+18;Sell your Produce!;Grocery shop name
+19;Sammy's Seed Shop;Seed shop name
+20;Tamara's Tools;Tool shop name
+21;Beehive;Beehive item name
+22;Compost Heap;Compost Heap item name
+23;Turf;Turf Item Name
+24;Tomato Seed;Tomato Seed Item name
+25;Secateurs;Secateurs Item name
+26;Tomato;Tomato Item Name
+27;Power Secateurs;Power Secateurs Item name
+28;Apple Sapling;Apple tree sapling name
+29;Apple;Apple Item name
+30;Watering Can;Watering Can Item name
+31;Water Well;Well object name
+32;Apple Tree;Apple Tree entity name
+33;Wheat;Barley entity name
+34;Beehive;Beehive entity name
+35;Cabbage;Cabbage entity name
+carrot_name;Carrot;Carrot entity name
+37;Compost Heap;Compost Heap entity name
+38;Potato Plant;Potato plant entity name
+39;Tomato Plant;Tomato plant entity name
+40;Turnip;Turnip entity name
+41;Well;Well entity name
+42;Water;Water health factor
+43;D E A D;Dead message on health bar
+44;Health;Health stat name
+45;Watering Can III;2x2 watering can name
+46;Harvesting Fork II;Harvesting Fork II name
+47;Dibber;Dibber Name
+48;Golden Carrot;Golden Carrot
+49;Allows you to plant seeds in multiple tiles at once.;Dibber description
+50;Harvests fruit without removing the plant.;FruitPicker description
+51;Harvests your plants when they're grown.;Harvester description
+52;Some home grown produce!;Holdable description
+53;Can be used to make paths. Surround a bed with paths and have them connect to the house for a speed boost when working in that bed.;Paving description
+54;An object that can be placed in the world.;PlaceableObject description
+55;Plant these in soil and water them to start growing!;Seed description
+56;Digs up the grass to create areas for planting.;Shovel Description
+57;Resets tiles to their original grassy state.;Turf description
+58;Fill this up at a well and use it to water your plants.;Watering can description
+59;Area;Range stat
+60;Large Shovel;Shovel II name
+61;Watering Can IV;Watering Can III
+62;Compost Bucket;Compost Bucket Name
+63;Fill this with compost then apply it to your plants to feed them.;Compost bucket description
+64;Capacity;Capacity stat for items
+65;Compost Bin;Compost Bin Name
+66;Caleb's Compost Emporium;Compost Shop Name
+67;Top up your compost bin with this bag of compost.;Compost Bag description
+68;Plain Compost;Basic compost bag name
+69;Super Compost;Super compost name
+70;Fruity Compost;Weed free compost name
+71;Water retention;Dry out modifier name
+72;Growth rate;Growth modifier name
+73;Fruit growth rate;Fruit Growth rate name
+74;Fruit harvest;Productivity modifier name for fruiting plants
+75;Soil Quality;Soil Quality Factor name
+76;Trowel;Trowel name
+77;Helps to spread compost faster.;Trowel Description
+78;Compost Trug;Trug name
+79;Small Fork;Small Fork Name
+80;Weeder;Weeding tool Name
+81;Removes weeds from the soil.;Weed Tool Description
+82;Weeds;Weeds Requirement
+83;Weed suppression;Weed Growth modifier name
+84;Weed-kill chance;Weed kill chance stat
+85;Weed Killer;Weed killer name
+86;Redroot Weed;Red Root Weed Name
+87;Chance of introducing;Compost weed chance desc
+88;Standard Weed;Standard weed name
+89;Plant Waste;Plant Matter
+90;Compost Heap;Compost Heap Name
+91;Inventory;Inventory panel Name
+92;Put this in a compost heap to make your own compost.;Compostable item description
+93;Tarp;Tarp item name
+94;Put this over a compost heap to convert the plant matter to compost.;Tarp item desc
+95;Speed;Speed stat name
+96;Wooden Shovel;Wooden shovel name
+97;House;House
+98;Dirt Path;Dirt Path Item
+99;Beetroot Seeds;Beetroot seed
+100;Beetroot;Beetroot produce
+101;Beetroot Plant;Beetroot entity
+102;Sheep Trophy;Sheep Trophy Name
+103;New Trophy Unlocked:;New trophy message
+104;A collectable trophy. Place this in your garden to permanently unlock it. It will then spawn in your storage in all future saves.;Trophy description
+sale_sign_name;For Sale Sign;Land sale sign name
+106;For Sale!;Land buying panel title
+107;Would you like to buy this plot of land for your farm?;Land buying panel message
+108;Leek;Leek Plant name
+109;Leek Seeds;Leek seed name
+110;From version;Version for trophy
+111;Blueberry Bush;Blueberry sapling name
+112;Blueberry;Blueberry fruit name
+113;Blueberry Bush;Name of blueberry bush entity
+114;Wooden Cane;Name of wooden stake
+115;Wooden Fence;Name of fence post
+116;Shovel Trophy;Shovel Trophy
+117;Super Secateurs;Super Secateurs
+118;Watering Can II;Watering can 2
+119;Dibber;Dibber Name
+120;Upgrade Shop;Upgrade shop name
+121;Upgrade;Upgrade text
+122;Fully Upgraded;Fully upgraded text
+123;Item Burner;Plastic Melter Name
+124;Melted Plastic;Plastic item name
+125;Age factor;Age stat name
+126;Normal;Standard quality
+127;Good;Good quality
+128;Premium;Premium Quality
+129;Quality;Quality stat name
+130;Wheelbarrow;Wheelbarrow name
+131;Fertilizer Tub;Barrel name
+132;Fertilizer that can be mixed in with your compost to give it specific effects.;Jar description
+133;Growth Booster;Growth nutrient
+134;Weed Minimizer;Weed reduction nutrient
+135;Moisturizer;Nutrient that stops tiles drying out so fast
+136;Growth Booster II;Growth nutrient tier 2
+137;Fertilizer;Fertilizer stat name
+138;Contents;Contents stat name
+139;Fruitful;Fruitful fertilizer name
+140;Fertilizers;Fertilizers list name
+141;Sundial;Sundial name
+142;Grass;Grass terrain tile name
+143;Soil;Soil terrain tile name
+144;Paved Path;Paving terrain tile name
+145;Dirt Path;Dirt path tile name
+146;Step-stone;Step stone path tile name
+147;Water;Water tile name
+148;Germination Speed;Germination modifier name
+149;Compost Decay;Compost decay modifier name
+150;Broom;Broom item name
+151;Used to clean dirt off your pathways.;Path sweeper desc
+152;Abstract Sculpture;Abstract Sculpture name
+153;Sweetcorn;Sweetcorn name
+154;Sweetcorn Seeds;Sweetcorn seed name
+155;Broccoli;Broccoli Name
+156;Broccoli Seeds;Broccoli Seeds name
+157;Runner Beans;Runner Beans
+158;Runner Beans Seeds;Runner Beans Seeds
+159;Sturdy Support;Sturdy Support
+160;Moisturizer II;Moisturizer 2 name
+161;Moisturizer III;Moisturizer 3 name
+162;Weed Minimizer II;Weed minimizer 2
+163;Weed Minimizer III;Weed minimizer 3
+164;Fruitful II;Fruitful 2
+165;Fruitful III;Fruitful 3
+166;Growth Booster II;Growth Boost 2
+167;Growth Booster III;Growth Boost 3
+168;Bunny Statue;Bunny Statue
+169;Music Trophy;Music Statue
+170;Play;Play button main menu
+171;My Farms;saving and loading button main menu
+172;Options;Options button in main menu
+173;Quit;Quit button main menu
+174;Graphics;Options menu - graphics tab name
+175;Audio;Options menu - audio tab name
+176;Controls;Options menu - controls tab name
+177;Credits;Options menu - credits tab name
+178;New Farm;New farm button
+179;$0$ days ago;Save slot - time since last play - days
+180;$0$ hours ago;Save slot - time since last play - hours
+181;$0$ mins ago;Save slot - time since last play - minutes
+182;Just now;Save slot - time since last play
+183;Load;Load game screen - load save
+184;Delete;Load game screen - delete save button
+185;Currently Playing...;Load game screen - currently playing save slot
+186;Full-Screen;Graphics options - toggle full screen
+187;Sound Effects;Audio options - Sound fx volume slider
+188;Ambient Sounds;Audio options - ambient volume slider
+189;Loading...;Loading screen message
+190;Back;Loading page - on error - back to menu button
+191;An error occurred!;Loading page - error message
+192;Farm Name;New game page - text field
+193;Begin;New game page - Start button
+194;Unnamed;Default farm name
+195;Creating...;Creating new farm - load screen message
+196;Snowman;Snowman Name
+empty;Empty;Empty label for containers such as the fertilizer tub
+plant_waste_stat;Plant Waste;Label for stat bar in compost heap examine panel showing how much plant waste is currently in there.
+compost_conversion;Converting...;Examin panel for compost heap, label for stat bar showing how far along the conversion process is.
+container_contents;Contents;When examining a store, label for the contents bar showing how much is contained
+fertilizers_title;Fertilizers;Heading for UI sections that display the list of fertilizers in the compost
+water_seed_prompt;Water the seeds to begin the growing process!;Message in entity UI for un-activated seeds
+compost_warning;Lack of compost;Health examine panel, warning message for when plant doesn't have compost
+germinating;Germinating...;Seed examine panel, label for germination prog bar
+health_bar_title;Health;Title for health bar in health examine panel
+age_warning;Old age;Health issue message in health examine panel
+growth_buff_desc;Increases the speed of growth by $0$.;0 = buff percentage. Description for growth modifier buff.
+water_retain_buff_desc;The soil stays watered for $0$ longer.;0 = buff percentage. Description for water retention buff, that stops soil tiles from drying so quickly.
+compost_decay_buff_desc;Increases compost decay time by $0$.;0 = buff percentage. Description for the buff that increases compost decay time.
+fruit_growth_buff_desc;Increase the speed of fruit growth by $0$;0 = buff percentage. Desc for fruit growth buff.
+fruit_yield_buff_desc;Increases the amount of fruit produced by $0$.;0 = buff percentage. Desc for fruit production buff.
+germinate_speed_buff_desc;Increases the speed of germination by $0$.;0 = buff percentage. Desc for germination buff.
+weed_suppress_buff_desc;Weeds take $0$ longer to grow.;0 = buff percentage.
+path_to_house_buff_desc;Tools work up to twice as fast on this tile.;Tool speed buff desc.
+compost_panel_title;Compost;Title for compost panel in examine UI
+buffs_panel_title;Other Buffs;Title for buffs panel in examine UI
+grow_time_stat_name;Grow Time;The stat name for the time it takes for a seed/plant takes to grow to full size.
+hour_abbr;h;Abbreviation for hours, when displaying time (duration).
+min_abbr;mins;Abbreviation for minutes, when displaying time (duration).
+sec_abbr;s;Abbreviation for seconds, when displaying time (duration).
+blueberry_bush_desc;Plant this sapling in a grassy area. Doesn't need watering!;description for blueberry bush
+default_desc;An item;Default description for an item.
+item_shop_amount;Amount;In shop, label for input field where you choose the number of items to buy or sell.
+stake_desc;Provides support for climbing plants, allowing them to grow taller.;Custom desc for stake items.
+compost_heap_desc;Put plant waste in here to make your own compost.;Description for compost heap entity component
+support_strength_stat;Strength;Name of the strength stat for plant supports (I.e. how unlikely they are to break)
+water_source_desc;A source of water. Fill up your watering can here.;Desc for water source component, used for well object.
+fence_desc;A small wooden fence. Currently only for decoration.;Description of the fence post item
+fertilizer_tub_desc;Place this next to a compost heap and fill it with fertilizer to apply buffs to your compost.;Description for fertilizer tubs.
+produce_desc;Some homegrown produce that can be sold in the town.;Description for fruit and veg.
+dirt_stat;Dirt Resistant;Stat name for dirt resistance stat (for pathways)
+tier;Tier;Tier for upgrades or fertilizers
+cup_trophy_name;Trophy;Trophy name
+max_value;Max;Text on button in shop that sets the value to the maximum. Must be small!
+thousand_abbr;k;Abbreviation for thousand, after stack numbers. E.g. 45k
+day_mon;Monday;Day to be shown in game clock display
+day_tues;Tuesday;Day to be shown in game clock display
+day_wed;Wednesday;Day to be shown in game clock display
+day_thurs;Thursday;Day to be shown in game clock display
+day_fri;Friday;Day to be shown in game clock display
+day_sat;Saturday;Day to be shown in game clock display
+day_market;Market Day;Day to be shown in game clock display
+stall_buy_title;For Sale!;Title of the buying stall UI in farmers market
+stall_buy_message;Would you like to buy this spot to place your stall?;Message in stall buying UI above buy button.
+stall_shop_name;Stall Accessories;Name of the stall accessory shop where you can buy upgrades and extra stuff for your stall.
+stall_upgrade_kit;Stall Upgrade Kit;Name of the stall upgrading kit item
+upgrade_kit_desc;Apply this to your stall to upgrade it and improve your sales.;Description of the stall upgrade kit item.
+stall_slot_item;Produce Box;Name of the stall item slot item.
+stall_slot_desc;Put this on your stall for an extra selling slot for your produce.;Description of the stall slot item.
+collection_collect;Collect;Collect button in farmers market collection box, for collecting left-over items
+collection_box_title;Collection Box;Title of the farmers marker collection box.
+stall_title;MARKET STALL;Title of the market stall UI
+sales_speed;Sales Speed;Name of the sales speed stat in your market stall
+stall_no_slots;No available slots;Message shown when you have no empty item slots in your market stall
+stall_choose_item;Choose an item to sell:;In stall UI, in inventory panel where you choose which items to put up for sale
+stall_empty_inv;You have no produce in you inventory to sell.;In stall UI, when you have no vegetables to sell.
+confirm;Confirm;On confirmation buttons
+stall_remove_offer;Remove Offer;In stall UI, on button you click to take an item off sale
+price_stat_name;Price;When displaying the price of an item or upgrade
+stall_slot_empty;Empty;Shown in the stall UI in an empty item slot
+restaurant_donate_title;Invest?;UI for donating to the restaurant, title
+restaurant_donate_message;The restaurant wants to upgrade! Your investment will allow them to make larger orders with bigger rewards. (Resets current tasks).;UI for donating to the restaurant, message
+restaurant_ui_title;RESTAURANT ORDERS;Title for the restaurant UI
+restaurant_closed;CLOSED;Shown on the sign when the restaurant is closed
+restaurant_bonus_rewards;Bonus Rewards:;Title for the bonus rewards panel in restaurant ui
+restaurant_claim_button;Claim!;Button to claim the bonus reward
+restaurant_reward_claimed;Claimed;Text on button after claiming the reward
+order_submit;Submit;On the button for completing a restaurant order
+order_done;Done!;Shown on completed orders in restaurant UI
+order_complete;Completed;Shown on completed orders in restaurant UI
+restaurant_time_left;$0$ days left;The time counter in restaurant UI, 0 = number of days.
+restaurant_final_day;Final day;Shown in the restaurant time counter when there's only one day remaining.
+restaurant_closed_message;Restaurant opens on Monday;Message shown in the closed restaurant UI
+plain_medal_name;Gold Medal;Name of a generic medal won at the veg competition
+medal_display_name;Medal Display;Name of the medal displaying table
+medal_display_desc;Display your medals in this to increase your reputation. With a higher reputation you can sell your produce for more money.;Description for the medal display table
+medal_display_ui_name;Medal Display;Name of medal display UI
+reputation_panel_title;Reputation Points;Title of the reputation panel in the medal display UI
+reputation_effect;Shops will pay +$0$% more for your produce.;Message in reputation panel. 0 = percent increase to your prices
+reputation_no_effect;You own another display containing more medals.;Message in reputation panel in medal display UI if there is another display in your farm which has more medals.
+competition_tent_name;Competition Tent;Name of Competition UI
+comp_choose_message;Choose a vegetable to enter...;Message in the choosing screen of the veg competition UI
+comp_no_veg;No premium vegetables in your inventory.;Message in veg comp choose screen if you have no premium veg in your inventory
+comp_banner_first;1st Place!;In the banner on veg comp results page, when you win
+comp_banner_second;2nd Place!;In veg comp results banner, when you come second
+comp_banner_lose;Unlucky!;In veg comp results banner, when you don't win anything
+comp_collect_button;Collect;Veg comp button to collect your winnings
+comp_ok_button;OK;Veg comp button in results page, when you didn't win anything
+medal_comp_desc;A collectible medal from the town's vegetable competition.;Description for medal items.
+weight_stat_name;Weight;Name of vegetable weight stat
+axe_desc;Used to cut down trees.;Axe description
+axe_item_name;Axe;Name of the axe item
+oak_logs_name;Oak Logs;Name of the oak logs item
+pine_logs_name;Pine Logs;Name of the pine logs item
+oak_sapling_name;Oak Sapling;Oak Sapling
+pine_sapling_name;Pine Sapling;Pine sapling item name
+sapling_desc;Plant this sapling in a grassy area. Doesn't need watering!;Description for all sapling types
+oak_tree_name;Oak Tree;Name of the oak tree entity
+pine_tree_name;Pine Tree;Name of the pine tree entity
+log_shop_name;Raw Materials Shop;Name of the shop that buys logs, rocks, and ores.
+rake_desc;Collects leaves that have fallen from trees. They can then be used to make compost.;Description of the leaf rake tool.
+rake_item_name;Rake;Name of the leaf rake item
+efficiency_stat;Efficiency;Name of the efficiency stat and upgrade
+dialogue_market;Every Sunday a farmers' market is held in this field! On market day you can buy a stall and put your produce up for sale. Your produce will sell throughout the day. I'll keep an eye on your stall so you can just go back to your farm and leave your produce to sell.;Dialgoue for the villager standing in the market field
+dialogue_stall_upgrades;Here you can buy upgrades for your market stall! I also offer a choice of three marketing boosts, and you can choose one each week. The marketing boost options change every week, so come and have a look on Mondays. My product prices are quite dynamic, so check before you buy!;Dialgoue for the villager at the stall upgrades shop
+dialogue_veg_comp;Want to enter any vegetables into the competition today? You can enter any premium (blue star) produce that you have. The vegetables are ranked by weight - come first or second to win big prizes! We can't return your produce though, so choose carefully if you want to take the risk. Losers get nothing!;Dialgoue for the villager running the veg comp
+dialogue_restaurant;Hey farmer, the restaurant needs your help! Every week they put out orders for specific vegetables. They only accept star quality vegetables, mind you. If you fulfil any orders you'll be paid very well. Complete all the orders for a given week and you'll get a bonus reward! If you want larger orders, talk to the chef. I'm sure you'll be able to come to some agreement.;Dialogue for the villager by the restaurant
+second_hand_shop_name;Sell your items!;Name of second hand shop
+no_item_to_sell;You don't have any items in your inventory that can be sold at this shop.;Message in shop ui when you don't have any items that can be sold at that shop
+root_veg_marketing_item;Root Veg Marketing;Name of the root veg marketing item, which boosts sales of root vegetables.
+evening_rush_marketing_name;Evening Rush;Name of the evening rush marketing, which increases sales at the end of the day.
+rainbow_marketing_name;Taste the Rainbow;Name of the Taste the Rainbow marketing, which gives you buff for every different category of produce you have on sale.
+berry_marketing_name;Berry Boost;Name of the berry boost marketing, which boosts sales of produce in the berry category
+leek_soup_marketing_name;Leek Soup Boost;Name of leek soup marketing boost
+category_boost_name;$0$ Boost;Name of marketing boost for the farmers' market. $0$ is the name of the category of produce that is boosted. E.g. Root Vegetables Boost
+category_boost_desc;All $0$ sell $1$ faster.;Description of a category-based marketing boost. 0 = category name, 1=percentage boost. E.g. All Root Vegetables sell 50% faster.
+rainbow_marketing_desc;For each category of produce you have on sale, your stall receives a +$0$ sales boost.;Description of the rainbow marketing for the farmers market. 0=percentage increase. E.g. …your stall receives a +5% sales boost.
+evening_rush_desc;Items sell $0$ faster during the final quarter of the day.;Description of the evening rush marketing boost for the farmers' market. 0=percentage increase, e.g. Items sell 10% faster…
+no_marketing;No marketing plan;In market stall UI, where it shows what marketing is active, for when you have no marketing.
+trending_text;Sells $0$ faster due to marketing.;Shown in market stall UI for an item that is boosted due to marketing. 0=percentage increase. E.g. Sells 30% faster…
+sold_out;SOLD OUT;Shown on shop button when the item you want to buy is sold out.
+marketing_sold_out;SOLD OUT - New stock next week;In stall shop, shown when your marketing options are all sold out
+marketing_section_name;Weekly Marketing (you can choose one);Header for marketing items section in stall shop
+produce_category;Category;Name of the category stat for produce.
+log_comp_desc;Logs from a tree. You can sell these to the log shop in town.;Description of logs
+marketing_item_desc;Apply this to your stall for a marketing boost. Lasts for one market day only.;Description of marketing items for farmers' market stall.
+category_berries;Berries;Produce category name
+category_brassicas;Brassicas;Produce category name
+category_root_veg;Root Vegetables;Produce category name
+category_vine_veg;Vine Vegetables;Produce category name
+category_grains;Grains;Produce category name
+category_alliums;Alliums;Produce category name
+list_and;and;For use when making a list of vegetables. Eg. Potatoes, Carrots, and Peas.
+recipe_marketing_desc;When selling $0$ together, they all sell $1$ faster.;Description of the recipe marketing type. 0=list of required vegetables, 1=percentage increase. E.g. When selling potatoes, carrot, and leeks together, they all sell 40% faster.
+leek_soup_boost;Leek Soup Boost;Name of leek soup marketing boost
+corn_boost;Grains Marketing;Name of marketing that boosts all corn produce.
+market_put_on_sale;Put on sale;In market stall UI, on button when putting an item up for sale
+market_button_no_slots;No free slots;In market stall UI, on button when putting an item up for sale but there are no free slots available (button is blocked).
+market_button_add_to_offer;Add to offer;In market stall UI, on the confirm button, when putting an item up for sale that is already on the stall. This adds the item to the existing offer.
+sprinkler_name;Sprinkler;Name of sprinkler item/entity
+sprinkler_2_name;Fan Sprinkler;Name of tier 2 sprinkler
+sprinkler_desc;Sprays water over nearby tiles to keep your crops watered. Needs to be manually refilled with water.;Sprinkler description
+autoharvest_name;Auto-Harvester;Name of the auto-harvester item and entity
+autoplanter_name;Auto-Planter;Name of the auto planter item and entity
+machine_box_name;Item Container;Name of the container that connects with automation machines.
+machine_box_desc;A container for holding items. Commonly used together with machines.;Description for the container that is used with the automation machines.
+autoharvester_desc;Place this at the edge of a vegetable bed and it will harvest your crops for you. Needs access to an Item Container to store the vegetables.;Description for the autoharvester
+autoplanter_desc;Place this at the edge of a vegetable bed and it will plant crops for you. Needs access to an Item Container with seeds in it.;Description of the auto-planter
+range_stat_name;Range;Name of range stat
+tiles_unit;tiles;The unit of distance in the game
+sprinkler_water_dur;Watering Duration;Stat name for the length of time that a sprinkler waters before running out of water
+apple_tree_name;Apple Tree;Name of apple tree
+apple_name;Apple;Name of the apple fruit from the apple tree
+apple_sapling_name;Apple Tree;Name of the apple tree sapling item
+pruning_tool_name;Pruning Shears;Name of the tool that prunes fruit trees
+category_fruit;Fruit;Name of the produce category for fruit
+pruning_factor_name;Pruning;Name of the pruning health factor
+pruning_factor_warning;Needs pruning;Message shown in health UI when tree needs pruning
+pruner_desc;Cuts off excess branches from fruit trees and bushes.;Description of pruning tool item
+onion_plant_name;Onion;Name of the onion plant
+onion_veg_name;Onion;Name of the harvested onion vegetable
+onion_seeds_name;Onion Seeds;Name of the onion seeds item
+sledge_hammer_name;Sledge Hammer;Name of the sledge hammer item, used to destroy objects in the world
+sledge_hammer_desc;Destroys objects in the world and (sometimes) retreives them.;Description for sledgehammer tool
+empty_bottle_name;Empty Bottle;Name of the empty bottle item
+maple_syrup;Maple Syrup;Name of maple syrup item
+syrup_extractor_name;Syrup Extractor;Name of the syrup extractor machine
+maple_tree_name;Maple Tree;Name of the maple tree
+empty_bottle_desc;Can be filled with liquid.;Desc of the empty bottle items, used in maple syrup or olive oil production
+syrup_extractor_desc;Place next to a maple tree to slowly extract its sap. You can then harvest the syrup using empty bottles.;Description for syrup extractor
+category_artisan;Condiments;Category name for crated products, like oil, maple syrup
+edible_buff_desc;Eat this cookie for a special buff.;Description of edible buff cookies
+test_desc;Test Description of buff;Test
+double_harvest_buff_desc;Doubles the amount of produce you get when harvesting.;Description of buff
+double_harvest_buff_name;Double Cookie;Name of buff
+wagon_shop_name;Travelling Salesman;Name of the travelling salesman shop that turns up sometimes in town
+star_cookie_name;Star Cookie;Name of the star shaped cookie that gives you a buff that ensures star quality veg
+star_cookie_desc;Guarantees good quality produce when harvesting.;Description of star cookie buff
+blue_star_cookie_name;Blue Star Cookie;Name of blue star cookie
+blue_star_cookie_desc;Guarantees one premium quality produce per harvest.;Description of blue star cookie buff
+sprinkles_cookie_name;Sprinkles Cookie;Name of Sprinkles Cookie
+sprinkles_cookie_desc;Allows you to water entire vegetable beds with a single action.;Description of sprinkle cookie 
+beehive_name;Beehive;Name of the beehive item and entity
+empty_jar_name;Honey Jar;Name of the empty jar (for honey) item
+honey_jar_name;Honey;Name of the jar of honey item
+honey_jar_desc;Can be used to take honey from a beehive.;Description of the empty honey jar item.
+hive_desc;Bees will fill this with honey which you can then harvest using a Honey Jar.;Description of the beehive
+beehive_1_name;Beehive I;Name of tier 1 beehive
+beehive_2_name;Beehive II;Name of tier 2 beehive
+beehive_3_name;Beehive III;Name of tier 3 beehive
+flower_1_name;Daisies;Name of the tier 1 wild flower in the bees feature
+hive_productivity;Productivity;Name of the productivity stat for hives, i.e. honey production speed
+shrub_cutter_desc;Removes small plants and wild flowers that may be growing in the grass in your garden.;Description of the shrub cutting tool
+shears_name;Shears;Name of the shears tool, that cuts away shrubs and small plants
+flower_1_seeds;Daisy Seeds;Name of the tier 1 flower seeds
+flower_2_seeds;Cosmos Seeds;Name of tier 2 flower seeds
+flower_2_name;Cosmos;Name of flower tier 2
+bee_glove_desc;Protects you against bee stings when harvesting honey.;Description for bee glove
+bee_glove_name;Beekeeping Gloves;Name of bee gloves
+protection_upgrade;Protection;Name of protection stat
+beehive_4_name;Beehive IV;Name of tier 4 beehive
+flower_3_name;Marigolds;Name of tier 3 flower
+flower_3_seeds;Marigold Seeds;Name of tier 3 flower seeds
+bee_flower_desc;Plant on grass tiles. When fully-grown, these increase the productivity of neibouring beehives.;Description of flowers
+dialogue_animal_shop;Welcome to my bee shop! Just buy some beehives and pop them down in your garden to get started. Once the bees have made some honey you can harvest it using empty jars. Be careful not to get stung!;Dialogue for animal shop owner
+animal_shop_name;Bert's Beehives;Name of animal shop
+flower_life_stat;Life-Time;Life length stat for the bee flowers

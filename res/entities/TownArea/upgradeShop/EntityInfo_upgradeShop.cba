@@ -1,0 +1,17 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			scale = 1
+			additive = false
+			modelFile = upgradeShop.cba
+		}
+	]
+}
+PICKING = {
+	name = 120
+}
+UPGRADE_SHOP = {
+}

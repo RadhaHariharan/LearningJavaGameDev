@@ -1,0 +1,19 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = LeafModel.cba
+		}
+	]
+}
+DECORATION = {
+	radius = 0.17
+	deathEffect = {
+		type = reference
+		id = temp_empty.cba
+	}
+}
+LEAF = {
+}

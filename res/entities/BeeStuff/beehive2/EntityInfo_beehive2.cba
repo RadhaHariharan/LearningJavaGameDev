@@ -1,0 +1,51 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = hive.cba
+		}
+		{
+			modelFile = honey1.cba
+			additive = true
+		}
+		{
+			modelFile = honey2.cba
+			additive = true
+		}
+		{
+			modelFile = honey3.cba
+			additive = true
+		}
+	]
+}
+INFO = {
+	show_entity_info = true
+	name = beehive_2_name
+}
+TILE_OBJECT = {
+	size = 1
+	isBlock = true
+	terrainType = grass
+}
+PICKING = {
+}
+DESTRUCTIBLE = {
+	item_id = beehive2
+	retrieve_chance = 1
+	base_duration = 2
+}
+HIVE = {
+	tier = 2
+	holes = [
+		{
+			direction = SOUTH
+			position = 0.5;0.817;0.68
+		}
+		{
+			direction = NORTH
+			position = 0.5;0.817;0.33
+		}
+	]
+}

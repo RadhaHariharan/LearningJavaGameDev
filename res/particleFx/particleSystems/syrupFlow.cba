@@ -1,0 +1,41 @@
+particleSystem = {
+	type = emitter
+	settings = {
+		type = quad
+		texture = syrupBlob
+		pps = 35
+		components = [
+			{
+				type = LIFE_LENGTH
+				averageLife = 0.25
+				std = 0.2
+			}
+			{
+				type = OFFSET
+				offset = 0.0061;0.28433;0.437
+				offsetVarName = waterOffset
+			}
+			{
+				type = FADE
+				fadeInEnd = 0.15
+				fadeOutStart = 0.8
+			}
+			{
+				type = GRAVITY
+				gravity = -4
+			}
+			{
+				type = SPEED
+				initialDirection = 0;0;1
+				initialSpeed = 1.7
+				angle = 10
+			}
+			{
+				type = SIZE
+				averageSize = 0.13
+				averageSizeVarName = dropSize
+				std = 0.2
+			}
+		]
+	}
+}

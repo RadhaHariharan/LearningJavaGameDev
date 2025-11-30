@@ -1,0 +1,9 @@
+{
+	top_pad = 55
+	side_pad = 65
+	pad_to_banner = 55
+	banner_height = 100
+	pad_to_rewards = 10
+	reward_box_height = 80
+	reward_box_width = 300
+}

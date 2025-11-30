@@ -1,0 +1,74 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = potato0.cba
+		}
+		{
+			modelFile = potato1.cba
+		}
+		{
+			modelFile = potato2.cba
+		}
+	]
+}
+TILE_OBJECT = {
+	size = 1
+	terrainType = soil
+}
+PICKING = {
+}
+INFO = {
+	name = 38
+	showName = true
+}
+SEED = {
+	germinationTime = 28
+}
+HEALTH = {
+	healthDownTime = 190
+}
+GROWTH = {
+	modelStages = 1;2
+	growTime = 230
+}
+HARVESTABLE = {
+	itemId = potato
+	harvestCount = 6
+	effect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplode.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.14183;0.33182;0.080859
+			}
+		]
+	}
+	flying_item_emitter = {
+		offset = 0;0;0
+		velocity_calculator = {
+			id = standard
+			speed = 7.5
+			variance_degrees = 40
+		}
+	}
+}
+WATER_REQ = {
+	dryOutTime = 89
+}
+SOIL_QUALITY_REQ = {
+	baseValue = 0.6
+}
+WEEDS_REQ = {
+	influence = 0.8
+	weedTime = 262
+}
+AGE = {
+}

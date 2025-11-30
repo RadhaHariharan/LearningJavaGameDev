@@ -1,0 +1,56 @@
+particleSystem = {
+	type = emitter
+	settings = {
+		type = mesh
+		model = cubeRound.cba
+		pps = 5
+		ppp = 432
+		components = [
+			{
+				type = LIFE_LENGTH
+				averageLife = 0.8
+				std = 0.25
+			}
+			{
+				type = SQUARE_SPAWN
+				width = 1
+				height = 1
+				normal = 0;1;0
+			}
+			{
+				type = GRAVITY
+				gravity = -25
+			}
+			{
+				type = COLOUR
+				colour = 0.723;0.485;0.216
+			}
+			{
+				type = ROTATE_3D
+				rotateSpeed = 250
+			}
+			{
+				type = FADE
+				fadeInEnd = 0.07
+				fadeOutStart = 0.92
+			}
+			{
+				type = SIZE
+				averageSize = 0.18
+				std = 0.2
+			}
+			{
+				type = BOUNCE
+				damping = 0.6
+				floorHeight = 0
+			}
+			{
+				type = SPEED
+				initialDirection = 0;1;0
+				angle = 40
+				initialSpeed = 5.5
+				speedStd = 0.15
+			}
+		]
+	}
+}

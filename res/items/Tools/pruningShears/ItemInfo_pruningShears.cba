@@ -1,0 +1,56 @@
+ITEM = {
+	stacks = false
+	price = 250
+	nameId = pruning_tool_name
+	shop_info = {
+		shop_id = toolShop
+		category = tools
+	}
+	components = [
+		range = {
+        }
+        speed = {
+        }
+		pruner = {
+		}
+		upgradable = {
+			upgrades = [
+				range_upgrade = {
+					basePrice = 60
+					priceIncrease = 2.3
+				}
+				speed_upgrade = {
+					basePrice = 30
+					priceIncrease = 2.3
+				}
+			]
+		}
+		icon_creator = {
+			rotation_preset = tool
+			parts = [
+				main = {
+					mesh_options = [
+						{
+							model_file = model
+						}
+					]
+				}
+			]
+		}
+		icon_upgrader = {
+			upgrade_info = {
+				main_colour_upgrade = {
+					upgrade_id = speed_upgrade
+					colour_set = speed_colours
+				}
+				part_upgrades = [
+					{
+						part_id = main
+						upgrade_id = range_upgrade
+						tier_colours = null
+					}
+				]
+			}
+		}
+	]	
+}

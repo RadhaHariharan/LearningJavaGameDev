@@ -1,0 +1,16 @@
+STANDARD = {
+	save = false
+}
+RENDER = {
+	models = [
+		{
+			scale = 1
+			additive = false
+			modelFile = VegCompetitionTent.cba
+		}
+	]
+}
+PICKING = {
+}
+ON_CLICK = {
+}

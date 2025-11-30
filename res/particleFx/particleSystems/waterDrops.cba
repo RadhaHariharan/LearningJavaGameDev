@@ -1,0 +1,44 @@
+particleSystem = {
+	type = emitter
+	settings = {
+		type = quad
+		texture = waterDrop
+		pps = 100
+		components = [
+			{
+				type = LIFE_LENGTH
+				averageLife = 0.5
+			}
+			{
+				type = SQUARE_SPAWN
+				width = 1
+				height = 1
+				normal = 0;1;0
+			}
+			{
+				type = OFFSET
+				offset = 0;1;0
+				offsetVarName = waterOffset
+			}
+			{
+				type = FADE
+				fadeInEnd = 0.15
+			}
+			{
+				type = GRAVITY
+				gravity = -20
+			}
+			{
+				type = SPEED
+				initialDirection = 0;1;0
+				initialSpeed = 0
+			}
+			{
+				type = SIZE
+				averageSize = 0.18
+				averageSizeVarName = dropSize
+				std = 0.1
+			}
+		]
+	}
+}

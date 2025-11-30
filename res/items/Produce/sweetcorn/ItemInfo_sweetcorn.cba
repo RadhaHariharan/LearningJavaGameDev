@@ -1,0 +1,23 @@
+ITEM = {
+	stacks = true
+	price = 290
+	nameId = 153
+	components = [
+		holdable = {
+		}
+		produce = {
+			category = grains
+		}
+		compostable = {
+		}
+		containable = {
+			colour = 0.692857;0.391162;0.034934
+			linear_colour = true
+			mesh_id = corn
+		}
+		item_mesh = {
+			type_id = model_file
+			model_file = sweetcornFruit.cba
+		}
+	]		
+}

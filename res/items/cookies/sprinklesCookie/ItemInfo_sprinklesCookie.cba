@@ -1,0 +1,14 @@
+ITEM = {
+	stacks = false
+	price = 400
+	nameId = sprinkles_cookie_name
+	components = [
+		edible_buff = {
+			description = sprinkles_cookie_desc
+			duration = 250
+			buff_effect = {
+				id = bed_watering_buff
+			}
+		}
+	]		
+}

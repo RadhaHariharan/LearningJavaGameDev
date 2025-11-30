@@ -1,0 +1,73 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = cuteTree0.cba
+		}
+		{
+			modelFile = cuteTree1.cba
+		}
+		{
+			scale = 1
+			modelFile = mapleTree.cba
+		}
+		{
+			scale = 1
+			modelFile = twigs.cba
+		}
+	]
+	parts = [
+		main = {
+			startShown = true
+			useMainTransform = true
+			defaultMesh = 0
+		}
+		twigs = {
+			startShown = false
+			useMainTransform = false
+			defaultMesh = 3
+		}
+	]
+}
+PICKING = {
+}
+INFO = {
+	name = maple_tree_name
+	showName = true
+}
+TILE_OBJECT = {
+	size = 3
+	terrainType = grass
+}
+HEALTH = {
+	healthDownTime = 360
+}
+GROWTH = {
+	modelStages = 0;1;2
+	growTime = 600
+}
+PRUNING = {
+	twig_colour = 0.887597;0.44746;0.173052
+	leaf_colour = 0.564919;0.131568;0.090543
+	twigs_part_id = twigs
+	pruning_time = 300
+}
+AGE = {
+	harvestWindowTime = 3000
+	ageDecreaseTime = 1500
+}
+TREE = {
+	log_item_id = oakLogs
+	average_log_count = 3
+	tier = 1
+	trunk_radius = 0.2
+	leaf_colour = 0.565;0.132;0.09
+	leaf_elipsoid_radius_y = 0.937
+	leaf_elipsoid_radius_xz = 0.937
+	leaf_elipsoid_center = 0;1.633;0
+}
+MAPLE_TREE = {
+	production_rate = 0.1
+}

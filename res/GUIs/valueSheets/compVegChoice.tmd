@@ -1,0 +1,7 @@
+{
+	bar_colour = #2b7093
+	weight_icon = "weight_icon"
+	text_colour = $mainCol
+	icon_pad = 4
+	weight_icon_size = 20
+}

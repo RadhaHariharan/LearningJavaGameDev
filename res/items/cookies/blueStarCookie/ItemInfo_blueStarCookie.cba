@@ -1,0 +1,14 @@
+ITEM = {
+	stacks = false
+	price = 500
+	nameId = blue_star_cookie_name
+	components = [
+		edible_buff = {
+			description = blue_star_cookie_desc
+			duration = 5
+			buff_effect = {
+				id = ensure_premium_buff
+			}
+		}
+	]		
+}

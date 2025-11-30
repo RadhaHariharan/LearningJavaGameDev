@@ -1,0 +1,11 @@
+ITEM = {
+	stacks = false
+	price = 3000
+	nameId = 31
+	shopId = toolShop
+	components = [
+		object = {
+			blueprintId = well
+		}
+	]	
+}

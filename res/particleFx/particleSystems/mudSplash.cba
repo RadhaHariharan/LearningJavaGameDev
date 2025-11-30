@@ -1,0 +1,45 @@
+particleSystem = {
+	type = emitter
+	settings = {
+		type = mesh
+		model = blob.cba
+		pps = 60
+		ppp = 432
+		components = [
+			{
+				type = LIFE_LENGTH
+				averageLife = 1
+			}
+			{
+				type = SQUARE_SPAWN
+				width = 1
+				height = 1
+				normal = 0;1;0
+			}
+					{
+				type = ROTATE_3D
+				rotateSpeed = 500
+			}
+			{
+				type = GRAVITY
+				gravity = -15
+			}
+			{
+				type = SPEED
+				initialDirection = 0;1;0
+				angle = 30
+				initialSpeed = 3
+				speedStd = 0.2
+			}
+			{
+				type = COLOUR
+				colour = 0.18;0.16;0.06
+			}
+			{
+				type = SIZE
+				averageSize = 0.025
+				std = 0.1
+			}
+		]
+	}
+}

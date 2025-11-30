@@ -1,0 +1,7 @@
+{
+	rel_width = 0.5
+	padding = 50
+	corners = 25
+	outer_col = #ffff1d
+	inner_col= #bbeb63
+}

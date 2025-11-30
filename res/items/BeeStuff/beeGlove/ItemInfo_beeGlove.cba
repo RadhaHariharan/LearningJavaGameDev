@@ -1,0 +1,52 @@
+ITEM = {
+	stacks = false
+	price = 430
+	nameId = bee_glove_name
+	shop_info = {
+		shop_id = animal_shop
+	}
+	components = [
+		bee_glove = {
+		}
+		upgradable = {
+			upgrades = [
+				protection_upgrade = {
+				}
+			]
+		}
+		icon_creator = {
+			rotation_preset = tool
+			parts = [
+				main = {
+					mesh_options = [
+						{
+							model_file = glove1
+						}
+						{
+							model_file = glove2
+						}
+						{
+							model_file = glove3
+						}
+					]
+				}
+			]
+		}
+		icon_upgrader = {
+			upgrade_info = {
+				main_colour_upgrade = {
+					upgrade_id = protection_upgrade
+					tier_colours = #a7966f;#cdb755;#e8c219;#f99b1c;#f96c1c;#e840bf
+				}
+				part_upgrades = [
+					{
+						part_id = main
+						upgrade_id = protection_upgrade
+						tier_meshes = 0;0;1;2
+						tier_colours = null
+					}
+				]
+			}
+		}
+	]	
+}

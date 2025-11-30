@@ -1,0 +1,54 @@
+ITEM = {
+	stacks = false
+	price = 50
+	nameId = 78
+	shopId = compostShop
+	components = [
+	    int_container = {
+            capacity = 10
+        }
+		compostBucket = {
+		}
+		upgradable = {
+			upgrades = [
+				capacity_upgrade = {
+				}
+			]
+		}
+		icon_creator = {
+			rotation = 20;20;0
+			parts = [
+				main = {
+					mesh_options = [
+						{
+							model_file = trug0
+						}
+						{
+							model_file = trug1
+						}
+						{
+							model_file = trug2
+						}
+						{
+							model_file = trug3
+						}
+						{
+							model_file = trug4
+						}
+					]
+				}
+			]
+		}
+		icon_upgrader = {
+			upgrade_info = {
+				part_upgrades = [
+					{
+						part_id = main
+						upgrade_id = capacity_upgrade
+						tier_colours = null
+					}
+				]
+			}
+		}
+	]	
+}

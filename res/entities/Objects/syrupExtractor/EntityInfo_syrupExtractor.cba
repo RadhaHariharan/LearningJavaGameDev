@@ -1,0 +1,58 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = syrupTank.cba
+		}
+		{
+			modelFile = tankConnected.cba
+		}
+		{
+			modelFile = liquid.cba
+		}
+	]
+	parts = [
+		frame = {
+			startShown = true
+			useMainTransform = true
+			defaultMesh = 0
+		}
+		liquid = {
+			startShown = false
+			useMainTransform = false
+			pivot_point = 0;0.3;0
+			defaultMesh = 2
+		}
+	]
+}
+INFO = {
+	show_entity_info = true
+	name = syrup_extractor_name
+	show_name = true
+}
+TILE_OBJECT = {
+	size = 1
+	isBlock = true
+	terrainType = grass
+}
+PICKING = {
+}
+CONNECTOR = {
+	models = 0;1;1;1;1;1
+	renderPartId = frame
+}
+DESTRUCTIBLE = {
+	item_id = syrupExtractor
+	retrieve_chance = 1
+	base_duration = 2
+}
+LIQUID_STORAGE = {
+	capacity = 50
+	liquid_part_id = liquid
+	liquid_colour = 0.386;0.102;0.025
+}
+SYRUP_TANK = {
+	speed_multiplier = 1
+}

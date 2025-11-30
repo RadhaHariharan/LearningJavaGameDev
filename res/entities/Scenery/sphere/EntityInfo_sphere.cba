@@ -1,0 +1,15 @@
+STANDARD = {
+	save = false
+}
+RENDER = {
+	models = [
+		{
+			scale = 1
+			additive = false
+			modelFile = Sphere.cba
+		}
+	]
+}
+SOUNDER = {
+	isAmbient = true
+}

@@ -1,0 +1,49 @@
+particleSystem = {
+	type = emitter
+	settings = {
+		type = mesh
+		model = stone.cba
+		pps = 0.1
+		components = [
+			{
+				type = LIFE_LENGTH
+				averageLife = 0.7
+				std = 0.2
+			}
+			{
+				type = FADE
+				fadeInEnd = 0.15
+				fadeOutStart = 0.8
+			}
+			{
+				type = COLOUR
+				colour = 0.638;0.377;0.155
+			}
+			{
+				type = ROTATE_3D
+				rotateSpeed = 400
+			}
+			{
+				type = GRAVITY
+				gravity = -6
+			}
+			{
+				type = SPEED
+				initialDirection = 0;1;0
+				initialSpeed = 1
+				angle = 180
+			}
+			{
+				type = SIZE
+				averageSize = 0.03
+				averageSizeVarName = dropSize
+				std = 0.35
+			}
+			{
+				type = BOUNCE
+				damping = 0.5
+				floorHeight = 0
+			}
+		]
+	}
+}

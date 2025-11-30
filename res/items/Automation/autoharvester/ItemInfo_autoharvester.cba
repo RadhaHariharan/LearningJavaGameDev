@@ -1,0 +1,14 @@
+ITEM = {
+	stacks = true
+	price = 1355
+	nameId = autoharvest_name
+	shop_info = {
+		shop_id = toolShop
+		category = production
+	}
+	components = [
+		connectObject = {
+			blueprintId = autoharvester
+		}
+	]	
+}

@@ -1,0 +1,11 @@
+ITEM = {
+	stacks = false
+	price = 830
+	nameId = 90
+	shopId = compostShop
+	components = [
+		object = {
+			blueprintId = compostHeap
+		}
+	]	
+}

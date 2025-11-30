@@ -1,0 +1,11 @@
+ITEM = {
+	stacks = true
+	price = 200
+	nameId = 131
+	shopId = compostShop
+	components = [
+		connectObject = {
+			blueprintId = fertilizerBarrel
+		}
+	]
+}

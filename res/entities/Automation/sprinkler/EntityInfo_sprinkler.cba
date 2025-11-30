@@ -1,0 +1,53 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = base.cba
+		}
+		{
+			modelFile = rotator.cba
+		}
+	]
+	parts = [
+		stand = {
+			startShown = true
+			useMainTransform = true
+			defaultMesh = 0
+		}
+		rotator = {
+			startShown = true
+			useMainTransform = false
+			defaultMesh = 1
+		}
+	]
+}
+INFO = {
+	name = sprinkler_name
+	show_name = true
+}
+TILE_OBJECT = {
+	size = 1
+	isBlock = true
+	blocks_soil = true
+	terrainType = soil
+}
+PICKING = {
+}
+SPRINKLER = {
+	range = 2
+	capacity = 50
+	water_duration = 240
+	visual_settings = {
+		id = spinner
+	}
+	particle_effect = {
+		type = reference
+		id = $sprinkle_particle_fx
+	}
+}
+DESTRUCTIBLE = {
+	item_id = sprinkler
+	retrieve_chance = 1
+}

@@ -1,0 +1,62 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = carrotSeed.cba
+		}
+		{
+			modelFile = carrot1.cba
+		}
+		{
+			modelFile = carrot2.cba
+		}
+	]
+}
+PICKING = {
+}
+INFO = {
+	name = carrot_name
+	showName = true
+}
+TILE_OBJECT = {
+	size = 1
+	terrainType = soil
+}
+SEED = {
+	germinationTime = 20
+}
+HEALTH = {
+	healthDownTime = 80
+}
+GROWTH = {
+	modelStages = 1;2
+	growTime = 110
+}
+HARVESTABLE = {
+	itemId = carrot
+	effect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplode.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.434153;0.527115;0.102242
+			}
+		]
+	}
+}
+WATER_REQ = {
+	dryOutTime = 55
+}
+WEEDS_REQ = {
+	weedTime = 172
+}
+AGE = {
+	harvestWindowTime = 100
+}

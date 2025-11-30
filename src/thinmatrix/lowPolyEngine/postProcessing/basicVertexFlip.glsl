@@ -1,0 +1,14 @@
+#version 150
+
+in vec2 in_position;
+
+out vec2 pass_textureCoords;
+
+void main(void){
+
+    vec2 texCoords = in_position * 0.5 + 0.5;
+    texCoords.y = 1.0 - texCoords.y;
+    pass_textureCoords = texCoords;
+    gl_Position = vec4(in_position, 0.0, 1.0);
+
+}

@@ -1,0 +1,80 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = Bush1.cba
+		}
+		{
+			modelFile = Bush2.cba
+		}
+		{
+			modelFile = Bush3.cba
+		}
+		{
+			modelFile = Bush4.cba
+			additive = true
+		}
+	]
+}
+PICKING = {
+}
+INFO = {
+	name = 113
+	showName = true
+}
+TILE_OBJECT = {
+	size = 2
+	terrainType = grass
+}
+HEALTH = {
+	healthDownTime = 400
+}
+GROWTH = {
+	modelStages = 0;1;2
+	growTime = 600
+}
+HARVESTABLE = {
+	itemId = blueberry
+	effect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplode.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.046478;0.21049;0.037909
+			}
+		]
+	}
+}
+FRUITER = {
+	itemId = blueberry
+	stageDuration = 500
+	fruitingCycles = [
+		{
+			requiredGrowthStage = 2
+			fruitStageModels = 3
+			fruitPerStage = 25
+		}
+	]
+	flying_item_emitter = {
+		offset = 0;0.87;0
+		spawn_shape = {
+			id = sphere_surface_spawn
+			radius = 0.88
+		}
+		velocity_calculator = {
+			id = spherical
+			speed = 5
+		}
+	}
+}
+AGE = {
+	harvestWindowTime = 1800
+	ageDecreaseTime = 1800
+}

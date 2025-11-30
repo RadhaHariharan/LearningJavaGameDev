@@ -1,0 +1,12 @@
+STANDARD = {
+	save = false
+}
+RENDER = {
+	models = [
+		{
+			scale = 1
+			additive = false
+			modelFile = Path_edges.cba
+		}
+	]
+}

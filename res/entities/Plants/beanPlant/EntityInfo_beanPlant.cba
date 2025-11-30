@@ -1,0 +1,106 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = bean0.cba
+		}
+		{
+			modelFile = bean1.cba
+		}
+		{
+			modelFile = bean2.cba
+		}
+		{
+			modelFile = bean3.cba
+		}
+		{
+			additive = true
+			modelFile = beanFruit0.cba
+		}
+		{
+			modelFile = bean4.cba
+		}
+		{
+			modelFile = bean5.cba
+		}
+		{
+			additive = true
+			modelFile = beanFruit1.cba
+		}
+	]
+}
+PICKING = {
+}
+INFO = {
+	name = 157
+	showName = true
+}
+TILE_OBJECT = {
+	size = 1
+	terrainType = soil
+}
+SEED = {
+	germinationTime = 60
+}
+HEALTH = {
+	healthDownTime = 300
+}
+GROWTH = {
+	modelStages = 1;2;3;5;6
+	growTime = 700
+}
+CLIMBER = {
+	growthStageCap = 2
+	weightFactor = 5
+}
+HARVESTABLE = {
+	itemId = beans
+	harvestCount = 6
+	effect = {
+		type = variant
+		effect = {
+			type = reference
+			id = leafExplode.cba
+		}
+		params = [
+			{
+				type = colour
+				varName = colour
+				value = 0.213412;0.404869;0.099635
+			}
+		]
+	}
+}
+FRUITER = {
+	itemId = beans
+	stageDuration = 280
+	fruitingCycles = [
+		{
+			requiredGrowthStage = 2
+			fruitStageModels = 4
+			fruitPerStage = 9
+		}
+		{
+			requiredGrowthStage = 4
+			fruitStageModels = 7
+			fruitPerStage = 14
+		}
+	]
+}
+WATER_REQ = {
+	dryOutTime = 220
+}
+WEEDS_REQ = {
+	influence = 1.0
+	weedTime = 607
+}
+SOIL_QUALITY_REQ = {
+	baseValue = 0.2
+	compostUseTime = 1200
+}
+AGE = {
+	harvestWindowTime = 1400
+	ageDecreaseTime = 1400
+}

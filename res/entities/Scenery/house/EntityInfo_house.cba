@@ -1,0 +1,32 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			additive = false
+			modelFile = newHouseTall.cba
+		}
+	]
+}
+TILE_OBJECT = {
+	size = 5
+	isBlock = true
+	blocksFence = true
+	terrainType = grass
+}
+PICKING = {
+	name = 97
+}
+STORAGE = {
+}
+BUFF_GIVER = {
+	buffId = tool_speed_buff
+	tier = 1
+}
+PARTICLE = {
+	effect = {
+		type = reference
+		id = smoke.cba
+	}
+}

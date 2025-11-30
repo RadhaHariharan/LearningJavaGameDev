@@ -1,0 +1,12 @@
+ITEM = {
+	stacks = true
+	price = 105
+	nameId = 68
+	defaultTool = compostBagEmptying
+	shopId = compostShop
+	components = [
+		compostBag = {
+			capacity = 30
+		}
+	]	
+}

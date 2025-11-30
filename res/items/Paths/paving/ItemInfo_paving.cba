@@ -1,0 +1,18 @@
+ITEM = {
+	stacks = true
+	price = 55
+	nameId = 5
+	shop_info = {
+		shop_id = toolShop
+		category = paths
+		lock_info = {
+			lock_type = amount_sold_lock
+			amount_needed = 500
+		}
+	}
+	components = [
+		pathItem = {
+			terrainType = tilePath
+		}
+	]
+}

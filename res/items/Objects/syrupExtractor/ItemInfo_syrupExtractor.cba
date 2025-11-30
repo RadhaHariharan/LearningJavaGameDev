@@ -1,0 +1,14 @@
+ITEM = {
+	stacks = true
+	price = 250
+	nameId = syrup_extractor_name
+	shop_info = {
+		shop_id = toolShop
+		category = production
+	}
+	components = [
+		connectObject = {
+			blueprintId = syrupExtractor
+		}
+	]	
+}

@@ -1,0 +1,13 @@
+ITEM = {
+	stacks = true
+	price = 230
+	nameId = 166
+	shopId = compostShop
+	components = [
+		nutrient_jar = {
+			contents = 30
+			fertilizer = growth_booster
+			tier = 2
+		}
+	]	
+}

@@ -1,0 +1,12 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = bee.cba
+		}
+	]
+}
+BEE = {
+}

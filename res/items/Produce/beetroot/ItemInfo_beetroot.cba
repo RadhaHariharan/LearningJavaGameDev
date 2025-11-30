@@ -1,0 +1,29 @@
+ITEM = {
+	stacks = true
+	price = 60
+	nameId = 100
+	description = produce_desc
+	components = [
+		holdable = {
+		}
+		produce = {
+			priceIncreaseFactor = 1.4
+			category = root_veg
+		}
+		compostable = {
+		}
+		edible = {
+		}
+		containable = {
+			colour = 0.221429;0.04579;0.055096
+			linear_colour = true
+			mesh_id = spheres
+		}
+		item_mesh = {
+			type_id = entity_reference
+			entity_id = Beetroot
+			mesh_index = 2
+			pivot_height = 0.2
+		}
+	]	
+}

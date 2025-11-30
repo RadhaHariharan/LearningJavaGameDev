@@ -1,0 +1,36 @@
+STANDARD = {
+	save = true
+}
+RENDER = {
+	models = [
+		{
+			modelFile = flower0.cba
+		}
+		{
+			modelFile = flower1.cba
+		}
+		{
+			modelFile = flower2.cba
+		}
+		{
+			modelFile = flower3.cba
+		}
+	]
+}
+PICKING = {
+}
+INFO = {
+	name = flower_2_name
+	showName = true
+}
+TILE_OBJECT = {
+	size = 1
+	terrainType = grass
+}
+FLOWER = {
+	tier = 2
+	flower_positions = -0.2167;0.269;-0.0534;0.187;0.17;-0.364
+}
+SHRUB = {
+	item_id = flower2Seeds
+}
